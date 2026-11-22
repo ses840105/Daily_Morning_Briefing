@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing, November 22, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.As news of the Robot Industry Promotion Agency-2nd Operations Company, advanced defense robots, and expansion of physical AI are joining forces, it is attracting great attention from the global tech industry.
+In addition, as for the next-generation model and infrastructure trends, antropic mathematician and Claude Riemann's hypothesis proof argument continues, and the competition for leadership in the ecosystem appears to be intensifying.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on the analysis of the signing of a business agreement between the Korea Robot Industry Promotion Agency and the Army's 2nd Operations Command to expand the introduction of advanced robots and physical AI in the defense field.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+Key papers released today include One Dictionary, Two Dynamics: A study on repurposing video diffusion transducers for self-supervised latent action learning, which is highly regarded for its inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Enhans pointed out the changes that technological innovation will bring, highlighting that ChatGPT is just the beginning and that the era of LAM and AI agents is coming beyond LLM.
+Additionally, the Two Minute Papers channel highlighted DeepMind Just Announced the Best Thing AI Has Ever Done and provided key takeaways for practitioners and developers to keep an eye on.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tool to note is Speculative Decoding - a lossless 3x inference acceleration technique.A small draft model speculatively generates multiple tokens at lightning speed, and the main target model verifies them in parallel in just one forward operation, reducing decoding speed by 2 to 3 times without losing accuracy.
+Also worth noting are the key techniques: DPO & SimPO - Direct Preference Sorting without Compensation Model.This is an alignment technique that directly learns the human preference dataset using only a simple cross-entropy loss function by mathematically replacing the complex reward model learning and PPO sampling loop of reinforcement learning-based RLHF.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.Despite the plunge in the U.S. stock market, investors' attention was focused on news that the Federal Reserve's put was low and that price stability was a priority.
+Looking at foreign exchange and macro indicators, the Bank of Korea is expected to resume raising interest rates for the first time in three months, and a tightening trend will be detected until next year, which is expected to act as a major variable in future asset prices and liquidity.
+In addition, across industries and the stock market, differentiation by sector continues, with diagnoses regarding whether the KOSPI will recover to the 5,000 level, US inflation, and the Monetary Policy Committee's attention.
+
+In the field of international security and defense, the news of the Robot Industry Promotion Agency-2 Operations Company, advanced defense robots, and expansion of physical AI were highlighted as major agenda items.
+In addition, on the global defense industry and diplomatic cooperation stage, there is a trend of signing a business agreement between the Korea Robot Industry Promotion Agency and the Army's 2nd Operational Command to expand the introduction of advanced robots and physical AI in the defense field, and geopolitical risk management is being emphasized.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+Today will be the day when the greatest opportunities of my life come.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
