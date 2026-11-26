@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing, November 26, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.The listing of Calci OpenAI on the US prediction market has a 28% chance of being listed in the first half of next year, drawing great attention from the global tech industry.
+In addition, as for the next-generation model and infrastructure trends, Mirae Asset TIGER Korea Humanoid Robot Industry ETF, individual net purchases exceed 500 billion won, and the competition for leadership in the ecosystem appears to be heating up even more.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on the push for mandatory safety measures in Japan, Open AI, and Anthropic, as well as analyzes related to the revision of the AI ​​Act.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+Key papers published today include: Irreducible Governance Structures for Autonomous Agent Systems: Fair Allocation, Strategy Proofability, and Multi-Scale Composition Research, which is highly regarded in terms of inference efficiency and autonomous agent sophistication.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Two Minute Papers focused on Claude AI's biggest mathematical innovation, but there is a problem, and pointed out the changes that technological innovation will bring.
+Additionally, the Two Minute Papers channel focused on Claude AI's unraveling the secrets of black holes and delivered key implications that executives and developers should pay attention to.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are Unsloth & QLoRA - an ultra-lightweight LLM finetuning framework that is 2x faster.It is a lightweight tool that accelerates fine tuning speed by 2x compared to Hugging Face and reduces memory usage by up to 80% by applying a mathematically accurate, manually derived custom backpropagation GPU kernel.
+Also noteworthy are the key techniques: LangGraph & Swarm - state graph-based multi-agent control.A state machine-based agent framework that goes beyond the limitations of one-way DAG pipelines and provides complete control over circulation, branching, human-in-the-loop, and distributed checkpointing.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.Investors' attention was drawn to the news that the Bank of Korea would raise its benchmark interest rate by 0.25% to 3.25% per annum.
+Looking at foreign exchange and macro indicators, the Bank of Korea is detecting a 0.25% point increase in the base interest rate to 3.25% per annum, which is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, across the industry and the stock market, there are diagnoses related to the Bank of Korea's continued hoeing and a 25bp increase in the base interest rate, and differentiation by sector continues.
+
+In the field of international security and defense, news of Intellibix Vix All Cam, acquisition of National Intelligence Service security function certification, and expansion of national defense and public markets were highlighted as major agenda items.
+In addition, on the global defense industry and diplomatic cooperation stage, the trend of Suncheon City, shipbuilding, and maritime infrastructure to foster the defense industry is confirmed, and geopolitical risk management is emphasized.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+I greet the miracles that this day brings with a grateful heart at every moment.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
