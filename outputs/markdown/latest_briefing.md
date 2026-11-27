@@ -1,109 +1,109 @@
 # 📰 GOOGLE NEWS BRIEFING | 데일리 모닝 카드뉴스 인텔리전스
-> **발행 일시**: 2026-11-26 09:00 KST | **에디션**: Google News Style Card Edition | **총 48개 카드뉴스**
+> **발행 일시**: 2026-11-27 09:00 KST | **에디션**: Google News Style Card Edition | **총 48개 카드뉴스**
 
 ================================================================================
 
 ## 📄 [SECTION 1] 🤖 최신 ML · AI · IT 테크 & 논문/유튜브/신규 툴 카드뉴스
 
 ### 🧠 1. 인공지능 & 머신러닝 (AI & Frontier LLM)
-- **[CARD 01 | 아시아경제]** [美 예측시장 칼시 "오픈AI 상장, 내년 상반기 가능성 28%"](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EOVB4bE9BV2x0OFZVMlhYZFlCUEhzbjA4WkljYTFIakxpTEw4dnBNTnFlb0lqVTBEbldEcHJhZkVhbnhPaU1Bem00ZzM3bVZUWlI1aXdLSktRQWJCeVFKcQ?oc=5) `11분 전`
-  - 💡 **핵심 요약**: 아시아경제 보도에 따르면 '오픈AI 상장, 내년 상반기 가능성 28%' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
-  - 🏷️ **키워드**: #오픈AI #생성형AI #LLM
-- **[CARD 02 | 레디앙]** [미래에셋 ‘TIGER 코리아휴머노이드로봇산업 ETF’, 개인 순매수 5000억원 넘어](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tR3pkUmVuQ19kUlc1eUw3X1dLVU01RXpDNjVMdDBHUzhFbl9PYnV2bGZpelZITUwyeEw5dThsZ0lnN09SMGpGWU9tVjFCR25JRnVvM240dGJ0TGZGNFFDZHdvbVVlTHhR?oc=5) `24분 전`
-  - 💡 **핵심 요약**: 레디앙 보도에 따르면 'TIGER 코리아휴머노이드로봇산업 ETF' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
-  - 🏷️ **키워드**: #휴머노이드로봇 #생성형AI #LLM
-- **[CARD 03 | 뉴스핌]** [日, 오픈AI·앤스로픽 등에 안전조치 의무화 추진...AI법 개정](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmblFQM3FPNndCb1BWU3dqemo3QzRWbkRJWUZ3aVJpM0FXUVJNX2FxcTYzT0Nxd3VQOTVNSnpMTUxrXzl4cncwNTdBWHZZM2l1cG1HZEh6MGtOLXM0?oc=5) `30분 전`
-  - 💡 **핵심 요약**: 뉴스핌 보도에 따르면 '日' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
-  - 🏷️ **키워드**: #오픈AI #생성형AI #LLM
-- **[CARD 04 | 뉴스핌]** [티로보틱스, CES 2027서 제조용 휴머노이드 공개](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oeURyb2cyYUFEenZ1azBaUG9JZklCNHV0dEkxNzZ2LXYzc1otaW5MUVNzcnZ5N2JtTlRFdmdGeTg5NFM5elZLSXdhdDBNbC1EX0JRcHZONm1WdmJt?oc=5) `37분 전`
-  - 💡 **핵심 요약**: 뉴스핌 보도에 따르면 '티로보틱스' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
-  - 🏷️ **키워드**: #휴머노이드로봇 #생성형AI #LLM
-- **[CARD 05 | 전북도민일보]** [전북 피지컬 AI, 특허가 있어야 투자가 따라온다](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNkNzLVNEeGRrdUhLMXdaa0NWUzlZMDJPM2hIMjFFYU9zQU9PdWtDWXRDN2RENm1sLTFfTFBQb25CRnpDVEx3aEdodTF2TkRxNnczZW8tcUFvOVNCNEFpVEY3Mmlob2gtSHJRaEZBLWtxOTNTNGRWRFVsRW5YT013akZ6dmFjelU?oc=5) `39분 전`
-  - 💡 **핵심 요약**: 전북도민일보 보도에 따르면 '전북 피지컬 AI' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
-  - 🏷️ **키워드**: #글로벌증시 #테크정책 #생성형AI
-- **[CARD 06 | 일간투데이]** [중부발전, 피지컬 AI로 발전현장 안전·효율 강화](https://news.google.com/rss/articles/CBMia0FVX3lxTE1vVmF3T3pWZzY3TkFmaDFGX3R3WTVaWUJuM2tOYjVXdUdLOGVkUVBnNmlMSmFTU214T19sY002dXFWZm1kSE50T3QzVEpUMGVQaHdVaFFUc1FkZmg1azZ5aVM2VVNnc3RGcG1v?oc=5) `47분 전`
-  - 💡 **핵심 요약**: 일간투데이 보도에 따르면 '중부발전' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
+- **[CARD 01 | 글로벌이코노믹]** [[특징주] 로봇주, 삼성전자 'CES' 휴머노이드 공개 기대.. '급등'](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSUd3TEZnZzRUX0xyN1Fic243NTZSendycE1nRjA5TkVtYnVyandhaDdhUTBWT2lKd1IxUDBuMlVZd0stQjE2R3c3NTUxeS1IbDdJTWVBTHNRLUd1S2FOT3EtSWZFdUlDU1ZJUGtWZFc1b2NLQk1JOVNXM2N2Mnh4N1VsMDJBQW1O?oc=5) `13분 전`
+  - 💡 **핵심 요약**: 글로벌이코노믹 보도에 따르면 'CES' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
+  - 🏷️ **키워드**: #HBM반도체 #휴머노이드로봇 #생성형AI
+- **[CARD 02 | Chosunbiz]** [[특징주] 삼성전자 휴머노이드 공개 기대감에…로봇주 上](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUklyMEQ3WUthYW9ZaHg1eWkwLVpVU2ljT3QxRXNOVE8xdVRlRkROM25say1xMFJzQU5TWnFLNVB0TnBLd29CSHFjdmZLZzFWSGhveThKTXpWZGc1cWt0aHZqT01wZVBmUXhnbmpVaVJSWnJ6eTVvVEZvNlQyMHhWWDY1S3BqV2010gGcAUFVX3lxTE03WkIyMzJDdDRrWTNiTGtGSVFqVEhpRjh1a3M1YXI0RlpWQnE3dFZjdFA5TGM3UVJ5YXkyVXl5bGlZR0U4YmN3MUthcjhyZ1FMNXRTZ0FRZHlmTGx6UGl1ZHdCOWNqbTdOOTVnLXVDQTljU0puaFlSQ0E4MjlRXzZLSUwwQ0dHV0k5TzFzd3JvbWl3Y19qSlAzNWU5RQ?oc=5) `24분 전`
+  - 💡 **핵심 요약**: Chosunbiz 보도에 따르면 '삼성전자 휴머노이드 공개 기대감에' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
+  - 🏷️ **키워드**: #HBM반도체 #휴머노이드로봇 #생성형AI
+- **[CARD 03 | 전자신문]** [스페이스뱅크, 성균관대서 국방 피지컬 AI 교육…음성으로 무인체계 임무 지시](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xOVFRUDgzbG5zSGI5ME1jVHQ1cWZSUlQ0SDY3aVFXQkU3NlI2YThyUzZXeS03SjdsV1g0T3YtODEzRGlFTEoyUUpQZG00Zw?oc=5) `26분 전`
+  - 💡 **핵심 요약**: 전자신문 보도에 따르면 '스페이스뱅크' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
+  - 🏷️ **키워드**: #글로벌방산 #생성형AI #LLM
+- **[CARD 04 | 마켓인]** [미국 AI칩 우회수출 차단하자 중국 AI 개발 차질](https://news.google.com/rss/articles/CBMic0FVX3lxTE9LajY0UG5MNng4V2ZfcWgtdy1aWTJMX3pkajZ4dmJ1bnpKbkIweDZjN0FwM3VoX0dIMDFLckluUjVfLUdYNFlNUzNtOThKSEZ1dzN5Z3l4bXhCQ2dwN01vZHgzdFFOaVlNc3VHa1I4R1JOTk0?oc=5) `35분 전`
+  - 💡 **핵심 요약**: 마켓인 보도에 따르면 '미국 AI칩 우회수출 차단하자 중국 AI 개발 차질' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
   - 🏷️ **키워드**: #생성형AI #LLM #머신러닝
+- **[CARD 05 | 매일경제 마켓]** [특징주, 크라우드웍스-피지컬 AI/휴머노이드 로봇 테마 상승세에 7.87% ↑](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xWkxQYmlabjUzZTRhdlJBREZqVS1wZzdvd0FKUUZVQ3N5MjZGNmxaTV9KX0w4MFo3WjdlR3ZYNzI5eVlhV3RGczFIdU1oME1DTGc?oc=5) `44분 전`
+  - 💡 **핵심 요약**: 매일경제 마켓 보도에 따르면 '특징주' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
+  - 🏷️ **키워드**: #휴머노이드로봇 #생성형AI #LLM
+- **[CARD 06 | 매일경제 마켓]** [특징주, 현대오토에버-피지컬 AI/휴머노이드 로봇 테마 상승세에 6.3% ↑](https://news.google.com/rss/articles/CBMiUkFVX3lxTE05eEJ4dERxa3U1VFBKb1R5TzRVaWJ6X3BRQzU1X003b2lkb0hfTEZWaHk1MXlyYjczRTJXdVN2UGdoRDN1bEo5bXFOU1phbG9nN0E?oc=5) `44분 전`
+  - 💡 **핵심 요약**: 매일경제 마켓 보도에 따르면 '특징주' 이슈가 AI·머신러닝 생태계의 주요 화두로 부각되었습니다. 프론티어 모델 경쟁력 강화와 엔지니어링 최적화 관점에서 업계의 이목이 집중되고 있습니다.
+  - 🏷️ **키워드**: #휴머노이드로봇 #생성형AI #LLM
 
 ### 💻 2. 빅테크 · 반도체 & 엔지니어링 동향
-- **[CARD 01 | 헬로디디]** [[조간브리핑] AI 데이터센터, 이제 우주로···스페이스X 100만 위성 시대 연다](https://news.google.com/rss/articles/CBMiakFVX3lxTE5PbTY2OHVfazlxMjlHSS0ycHVLcWQwY2lFTkxNZ1FBR2M5ZVVaQWpfeVVEYXhqVThRRFlUbjdqRVNnZ0dsczlkOXVmQi1ZYVV5dWoxbXNDdUlIQ2tYalJTVGRheXpLUTAtZ3c?oc=5) `20분 전`
-  - 💡 **핵심 요약**: 헬로디디에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
-  - 🏷️ **키워드**: #AI인프라 #빅테크 #AI반도체
-- **[CARD 02 | YTN]** [IPO 3대주 모두 공모가 하회...앤트로픽·스페이스X·SK하이닉스 부진](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GZEhBSWdWNmZuY3dJWS1ZODZCNGhLSkVoRXV2Y1VZYm1FaFBMNUZzRC1EMW1mSWhXSDZJQXVBa3cwTnN5OUUwTWhNdEloV3FhSUVURURZQU94QjlfWkE?oc=5) `22분 전`
-  - 💡 **핵심 요약**: YTN에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
-  - 🏷️ **키워드**: #Anthropic #HBM반도체 #빅테크
-- **[CARD 03 | www.thecommoditiesnews.com]** [SK하이닉스, 올해 100조 규모 주주환원...주가 5.3%대 상승 중](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sUmVJUURUbl8zQmtpR185UWZReU12V0M3SjRmTFZvTEo4c1VldFFpZ0FWRjB2WVB5TU9EWHFTSFpMSjVrZXBYdmJPekJmWDd1UTdEVlpBWks1d0FKeFFtUk9JT1lXcUkwV1hDX3hZY1Zsd01aTGo4?oc=5) `24분 전`
-  - 💡 **핵심 요약**: www.thecommoditiesnews.com에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
+- **[CARD 01 | 아시아경제]** [유가 불안에 태양광주 강세…우주 AI 데이터센터까지 확장하는 투자 기회](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tX2lZWHJnbjc1QUdzdTV2OHpsWk9BM21GdzFhZ3RKMlRaX0Q1YllOal9iaWRHb3VKUmRLOVA4cnQxZWF5amI5UUs2eVVpbkV0OXR5ZDZLamtuSnFsYWRnWA?oc=5) `13분 전`
+  - 💡 **핵심 요약**: 아시아경제에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
+  - 🏷️ **키워드**: #AI인프라 #글로벌증시 #빅테크
+- **[CARD 02 | 동아일보]** [SK하이닉스 순현금 1년도 안 돼 7.8배 급증…내년 100조+α 주주환원 기대](https://news.google.com/rss/articles/CBMidkFVX3lxTE1VNF8tcFlqX29IcmFkcjJrdE1UUDc5bFpnYU5UY2JPazZGXzhxMEgwNVlRMDJma0ZqM2N3NWh4ZzVFcUJOcVZEZGYzMVBCVGFlRTc3N1lIT3o0N3lpbHlhOS1QcHhRRXJCdmUyUU5oeGxucXp5NGfSAWZBVV95cUxQdGY3Z1FaNXlWb0hYMHFSdWNWUmtLNjB5SnZnbGEtbWVoOXIyejFKd2IyQ0VvdjlIQ2ozcWN3OXFUVWFITlJQZmE1UzdKd0N5VEdhdkl0NVBmV0xybm5VekxaSUJtRHc?oc=5) `13분 전`
+  - 💡 **핵심 요약**: 동아일보에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
   - 🏷️ **키워드**: #HBM반도체 #빅테크 #AI반도체
-- **[CARD 04 | 지디넷코리아]** [[AI 고속도로] 美 반도체 수출규제 후폭풍…아시아 AI 데이터센터 자금 조달 비상](https://news.google.com/rss/articles/CBMiVkFVX3lxTE14TTdncExGRjRhTDI3U3pQTUtzc2U3c2pGLWVkM0hBQl8xckZjaDZOTHI5YkgtX01oY3N4bXJjNGNkMExtUC1sTXZQendsVE5kNVBxUUdB?oc=5) `27분 전`
-  - 💡 **핵심 요약**: 지디넷코리아에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
-  - 🏷️ **키워드**: #AI인프라 #테크정책 #빅테크
-- **[CARD 05 | 비즈니스포스트]** [KT클라우드 경기 안산에 60MW급 AI 데이터센터 추가 구축, 2030년 가동 목표](https://news.google.com/rss/articles/CBMic0FVX3lxTE9zNmVEa0ZRalhwSVlHOGRNQWhkRTBFLVFGZ3N0SFNWOGxtNTRQZ3hrTUF4QWpFV0wwa1ZpQ04xM1BMNXFTd2hvRWVhSXNZeVpCZW9jVF80SjJieUpmZlBfdGVtelFUbWxnYkF3QW5LUzFtWTg?oc=5) `30분 전`
-  - 💡 **핵심 요약**: 비즈니스포스트에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
+- **[CARD 03 | 아시아투데이]** [동해 GS AI데이터센터 28일 착공…최대 120조원 투자 본격화](https://news.google.com/rss/articles/CBMibkFVX3lxTE5jcXZwOTBzb1p2OUVRRUtRQnl0ZllpU2JCWXNKSzFXa1ZNaGhJVEhQZVFna2NEUUVrVkYzOUNMZHB0TU11NXY2MUhlMWNOcTI5QVNQV3JaZVNWNk5oSm5sNVM0WlZhRXVzSHJXM2x3?oc=5) `14분 전`
+  - 💡 **핵심 요약**: 아시아투데이에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
+  - 🏷️ **키워드**: #AI인프라 #글로벌증시 #빅테크
+- **[CARD 04 | CPA뉴스]** [EY컨설팅, 사이버보안 역량 결집한 'EY 사이버보안 센터' 출범](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QZURadmRjOWpKSE95SEZsSjhGZkwwZVN1aG93dFNveEtQV0ZrX0cwbUI1VXg1bVh0UEF1X1VBMU1FVWw1cjlkNWo0ZkpXZFNHcnA1LWIwWFNwT2tfSVRQSmFJRUkwMU93?oc=5) `17분 전`
+  - 💡 **핵심 요약**: CPA뉴스에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
+  - 🏷️ **키워드**: #빅테크 #AI반도체 #클라우드
+- **[CARD 05 | G1방송]** [도의회 강릉 AI데이터센터 행정사무조사 특위 개최](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFZzREU0RhTlFWMndRdmw1MmMteXFuQzVVTXhjTHB5U3JaUjMwMUZPTk5YeTIyenpxaHhYQldQcy0zdkZfRnJpTEtKTy1qMlhkMnVaOFRsY0hMTzdwN0czTWNGVk4?oc=5) `25분 전`
+  - 💡 **핵심 요약**: G1방송에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
   - 🏷️ **키워드**: #AI인프라 #빅테크 #AI반도체
-- **[CARD 06 | 뉴시스]** [하루 새 시총 200兆 날아간 삼성전자·SK하이닉스…반등 나섰다[핫스탁]](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LaVAxYlM4T3NWV2k3VWJNSWdFSnd2YXNnUTlkcVJ6bHBDOXJxQzQ3OW1odkllQVJkTXdmdHptVXI5VHFXLUdLRHh5NnVaQ2I5N3M3MDRZX19HUlk0TXhIWtIBeEFVX3lxTFBMel9tQUpiUnpEYW9aMmVHRHM0cTcwTFlfLU83M0VWdlZyVEtwNm5rZ0xyZTFsdE1ubWNobEEyLVJrdWxsZVQ4NnZTQUdMN3NWYUdKOHJ3YnVwTjRWeXlKSWtKTVV5azNXeHhSTXBWQ2tOMWpPY0d1Vw?oc=5) `31분 전`
-  - 💡 **핵심 요약**: 뉴시스에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
+- **[CARD 06 | 이투데이]** [[특징주] 유럽 랠리·외인 '사자'에도…삼성전자 약보합·SK하이닉스 1%대↓](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mQVNUVnNkblZKRi0zblh3NDBIYzk4QzdmU2xJbzNHdThBNjRJelE4Z2JfX2J0Z05QNmNYendwTVRLYUh5UEFySlBFdXhOQTBiblMxRQ?oc=5) `28분 전`
+  - 💡 **핵심 요약**: 이투데이에서 전한 빅테크·반도체 주요 소식입니다. 글로벌 AI 인프라 확충과 차세대 반도체 공급망 재편 속에서 기업들의 대규모 투자 및 기술 동맹이 구체화되고 있습니다.
   - 🏷️ **키워드**: #HBM반도체 #빅테크 #AI반도체
 
 ### 📚 3. 최신 AI/ML 연구 논문 (ArXiv Papers)
-- **[CARD 01 | ArXiv (Marcelo Fernandez)]** [Irreducible Governance Structure for Autonomous Agent Systems: Fair Allocation, Strategy-Proofness, and Multi-Scale Composition](https://arxiv.org/pdf/2611.31284) `1시간 전`
-  - 💡 **핵심 요약**: [cs.AI] Autonomous agent governance is commonly framed as a problem of enforcing correct execution. However, in multi-agent systems, an equally fundamental question precedes execution: which...
+- **[CARD 01 | ArXiv (Weijie Lyu et al.)]** [AnyCam: Anything Can Represent Camera for Video Generation](https://arxiv.org/pdf/2611.34944v1) `2일 전`
+  - 💡 **핵심 요약**: [cs.CV] Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an...
+  - 🏷️ **키워드**: #ArXiv #AI논문 #딥러닝연구
+- **[CARD 02 | ArXiv (Xuweiyi Chen et al.)]** [Tracking Any Point with Agentic Visual Reasoning](https://arxiv.org/pdf/2611.34943v1) `2일 전`
+  - 💡 **핵심 요약**: [cs.CV] A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known...
   - 🏷️ **키워드**: #AI아키텍처 #ArXiv #AI논문
-- **[CARD 02 | ArXiv (Shaina Raza et al.)]** [MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake](https://arxiv.org/pdf/2611.31301) `1시간 전`
-  - 💡 **핵심 요약**: [cs.AI] Audio-video (AV) deepfakes can fake the face, the voice, or both. Most benchmarks only ask whether a clip is real or fake, so they cannot show whether a detector relies on the picture,...
+- **[CARD 03 | ArXiv (Yalin E. Sagduyu et al.)]** [Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](https://arxiv.org/pdf/2611.34942v1) `2일 전`
+  - 💡 **핵심 요약**: [cs.NI] End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at...
   - 🏷️ **키워드**: #ArXiv #AI논문 #딥러닝연구
-- **[CARD 03 | ArXiv (Trung Hieu Vuong et al.)]** [Conservative Overlap Fuzzy Rough Sets for Incomplete Data](https://arxiv.org/pdf/2611.31329) `1시간 전`
-  - 💡 **핵심 요약**: [cs.AI] Attribute reduction in incomplete information systems is difficult because missing values break the equivalence-class structure of rough set theory. We propose the Conservative Overlap...
+- **[CARD 04 | ArXiv (Violeta Kastreva et al.)]** [Tokenisation is not in APX](https://arxiv.org/pdf/2611.34938v1) `2일 전`
+  - 💡 **핵심 요약**: [cs.CL] In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is...
   - 🏷️ **키워드**: #ArXiv #AI논문 #딥러닝연구
-- **[CARD 04 | ArXiv (Yuhan Bian et al.)]** [Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs](https://arxiv.org/pdf/2611.31345) `1시간 전`
-  - 💡 **핵심 요약**: [cs.AI] In recent years, multimodal large language models (MLLMs) have achieved significant progress in chart-to-code generation. However, existing benchmarks mainly focus on static charts,...
-  - 🏷️ **키워드**: #프론티어LLM #ArXiv #AI논문
-- **[CARD 05 | ArXiv (Yuhan Bian et al.)]** [What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations](https://arxiv.org/pdf/2611.31346) `1시간 전`
-  - 💡 **핵심 요약**: [cs.AI] Recent advances in MLLMs have improved social understanding, enabling models to recognize emotions and distinguish truthful from deceptive behaviors. However, existing benchmarks...
-  - 🏷️ **키워드**: #휴머노이드로봇 #ArXiv #AI논문
-- **[CARD 06 | ArXiv (Mohammed Nayeem Khan et al.)]** [Antares-Smaug: Adversarial Names, Tokens and Attack Rewrites: Sanitisers Miss Unseen Generalisations](https://arxiv.org/pdf/2611.31347) `1시간 전`
-  - 💡 **핵심 요약**: [cs.AI] Laya is an open decision model: given a text, a question and K named options with descriptions, it returns one probability per option in a single pass, and software may act on the...
+- **[CARD 05 | ArXiv (Meenal Parakh et al.)]** [DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses](https://arxiv.org/pdf/2611.34936v1) `2일 전`
+  - 💡 **핵심 요약**: [cs.RO] Synthesizing diverse dexterous manipulation policies is challenging: existing simulation-based approaches rely on human demonstrations which are difficult to scale, or use generic...
+  - 🏷️ **키워드**: #ArXiv #AI논문 #딥러닝연구
+- **[CARD 06 | ArXiv (Xueyang Yu et al.)]** [Can image generation help visual reasoning? An empirical study](https://arxiv.org/pdf/2611.34935v1) `2일 전`
+  - 💡 **핵심 요약**: [cs.LG] Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper...
   - 🏷️ **키워드**: #ArXiv #AI논문 #딥러닝연구
 
 ### 📺 4. 유튜브 추천 테크 영상 (YouTube Tech Picks)
-- **[CARD 01 | Two Minute Papers]** [Claude AI’s Biggest Math Breakthrough Has A Problem.](https://www.youtube.com/watch?v=hwWlEuI359w) `어제`
-  - 💡 **핵심 요약**: [조회수 120,728회] Two Minute Papers 채널의 최신 테크 브리핑 영상입니다. 📝 The paper is available here: Compression and building in public: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Luk...
+- **[CARD 01 | 커리어해커 알렉스]** [에이전트 핵심 개념 4가지, 12분이면 AI 대화에 낍니다 | 메타 엔지니어 해설](https://www.youtube.com/watch?v=9xAE1XQfHS0) `17시간 전`
+  - 💡 **핵심 요약**: [조회수 12,575회] 커리어해커 알렉스 채널의 최신 테크 브리핑 영상입니다. AI 에이전트 시대에 가장 중요하다고 생각하는 네 가지 개념을 설명해 드립니다. Human on the loop, Human attention, Evaluation, ...
+  - 🏷️ **키워드**: #AI아키텍처 #테크유튜브 #AI트렌드
+- **[CARD 02 | 안될공학 - IT 테크 신기술]** [Agentic AI의 기술적 해부 (RAG, A2A, MCP, MAS,...)](https://www.youtube.com/watch?v=aDukCWkPbeQ) `1년 전`
+  - 💡 **핵심 요약**: [조회수 48,707회] 안될공학 - IT 테크 신기술 채널의 최신 테크 브리핑 영상입니다. 이번 영상에서는 단순히 질문에 답하는 것을 넘어, 스스로 목표를 세우고 행동하는 'Agentic AI'의 핵심 원리를 깊이 파헤쳐 봅니다.
+  - 🏷️ **키워드**: #AI아키텍처 #테크유튜브 #AI트렌드
+- **[CARD 03 | Two Minute Papers]** [Claude AI’s Biggest Math Breakthrough Has A Problem.](https://www.youtube.com/watch?v=hwWlEuI359w) `2일 전`
+  - 💡 **핵심 요약**: [조회수 161,423회] Two Minute Papers 채널의 최신 테크 브리핑 영상입니다. 📝 The paper is available here: Compression and building in public: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Luk...
   - 🏷️ **키워드**: #Anthropic #테크유튜브 #AI트렌드
-- **[CARD 02 | Two Minute Papers]** [Claude AI Solved The Secret Of Black Holes](https://www.youtube.com/watch?v=1jPdehG3Hms) `3일 전`
-  - 💡 **핵심 요약**: [조회수 253,072회] Two Minute Papers 채널의 최신 테크 브리핑 영상입니다. 📝 The paper is available here: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Ska...
+- **[CARD 04 | Two Minute Papers]** [Claude AI Solved The Secret Of Black Holes](https://www.youtube.com/watch?v=1jPdehG3Hms) `4일 전`
+  - 💡 **핵심 요약**: [조회수 264,434회] Two Minute Papers 채널의 최신 테크 브리핑 영상입니다. 📝 The paper is available here: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Ska...
   - 🏷️ **키워드**: #Anthropic #테크유튜브 #AI트렌드
-- **[CARD 03 | Fireship]** [17 million lines of AI slop just cracked a 167-year-old math problem...](https://www.youtube.com/watch?v=Jatwf_XOncE) `어제`
-  - 💡 **핵심 요약**: [조회수 778,231회] Fireship 채널의 최신 테크 브리핑 영상입니다. Start a free 14-day CodeRabbit Explain trial, no credit card required: A 41 day conversation with Claude just spat out 17 million lines of Lean that c...
+- **[CARD 05 | Yannic Kilcher]** [I BUILT A FULLY AUTOMATIC MANSPLAINER](https://www.youtube.com/watch?v=xHi8PUIVyoo) `3월 6일`
+  - 💡 **핵심 요약**: [조회수 13,569회] Yannic Kilcher 채널의 최신 테크 브리핑 영상입니다. All information about GTC and the DGX Spark Raffle is here: Links: Homepage: Merch: YouTube: Twitter: Discord: LinkedIn: If you want to support me, th...
   - 🏷️ **키워드**: #테크유튜브 #AI트렌드 #인사이트
-- **[CARD 04 | Fireship]** [Opus just lost to the last company you'd expect...](https://www.youtube.com/watch?v=jP9yjEDlc4k) `3일 전`
-  - 💡 **핵심 요약**: [조회수 1,524,661회] Fireship 채널의 최신 테크 브리핑 영상입니다. Railway is the smoothest way to deploy software: Google just dropped Gemini 4 Neon, a mid tier model that somehow outscores its own three week old fla...
-  - 🏷️ **키워드**: #테크유튜브 #AI트렌드 #인사이트
-- **[CARD 05 | 신성진 · Work by AX]** [AI 에이전트 업무자동화[27/27] 내 문서 올리면 AI가 학습한다? LLM 추론과 임베딩·멀티모달의 진실](https://www.youtube.com/watch?v=UuOWF6mdSzs) `2주 전`
-  - 💡 **핵심 요약**: [조회수 194회] 신성진 · Work by AX 채널의 최신 테크 브리핑 영상입니다. 퇴근이 빨라지는 AI · 무조건 구독 · 소장 AI 에이전트 업무자동화 27/27번째 편입니다. 전체 순서는 재생목록에서 볼 수 있습니다.
-  - 🏷️ **키워드**: #프론티어LLM #AI아키텍처 #테크유튜브
-- **[CARD 06 | Yannic Kilcher]** [I BUILT A FULLY AUTOMATIC MANSPLAINER](https://www.youtube.com/watch?v=xHi8PUIVyoo) `3월 6일`
-  - 💡 **핵심 요약**: [조회수 13,536회] Yannic Kilcher 채널의 최신 테크 브리핑 영상입니다. All information about GTC and the DGX Spark Raffle is here: Links: Homepage: Merch: YouTube: Twitter: Discord: LinkedIn: If you want to support me, th...
+- **[CARD 06 | Yannic Kilcher]** [Traditional X-Mas Stream](https://www.youtube.com/watch?v=Dr6jw-WAd9E) `12월 29일`
+  - 💡 **핵심 요약**: [조회수 4,598회] Yannic Kilcher 채널의 주요 테크 분석 영상으로, 'Traditional X-Mas Stream' 관련 핵심 기술 변화와 시사점을 다룹니다.
   - 🏷️ **키워드**: #테크유튜브 #AI트렌드 #인사이트
 
 ### 🛠️ 5. 주목할 만한 AI/ML 신규 툴 & 핵심 기법 (New AI Tools & Techniques)
-- **[CARD 01 | Unsloth AI]** [Unsloth & QLoRA - 2배 빠른 초경량 LLM 파인튜닝 프레임워크](https://github.com/unslothai/unsloth) `오늘`
-  - 💡 **핵심 요약**: 수학적으로 정확하게 수동 유도된 커스텀 역전파(Backpropagation) GPU 커널을 적용하여, 허깅페이스 대비 파인튜닝 속도를 2배 가속하고 메모리 사용량을 최대 80% 줄인 경량화 도구입니다.
-  - 🏷️ **키워드**: #프론티어LLM #AI툴 #ML기법
-- **[CARD 02 | LangChain / OpenAI]** [LangGraph & Swarm - 상태 그래프 기반 멀티 에이전트 제어](https://github.com/langchain-ai/langgraph) `오늘`
-  - 💡 **핵심 요약**: 단방향 DAG 파이프라인의 한계를 넘어, 순환(Cycles), 분기, 휴먼인더루프(Human-in-the-loop), 분산 체크포인팅을 완벽하게 제어할 수 있는 상태 머신 기반 에이전트 프레임워크입니다.
-  - 🏷️ **키워드**: #AI아키텍처 #AI툴 #ML기법
-- **[CARD 03 | LMSYS Org / UC Berkeley]** [SGLang & RadixAttention - KV 캐시 계층 트리 재사용 추론 엔진](https://github.com/sgl-project/sglang) `오늘`
+- **[CARD 01 | LMSYS Org / UC Berkeley]** [SGLang & RadixAttention - KV 캐시 계층 트리 재사용 추론 엔진](https://github.com/sgl-project/sglang) `오늘`
   - 💡 **핵심 요약**: 프롬프트 템플릿, 퓨샷 예제, 시스템 프롬프트 등 공통 접두사(Prefix)를 기수 트리(Radix Tree)로 자동 캐싱하여 재계산 없이 즉각 응답하는 초고속 복합 추론 서빙 시스템입니다.
   - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
-- **[CARD 04 | Stanford NLP]** [DSPy - 프롬프트 엔지니어링 대신 선언적 프로그래밍과 자동 최적화](https://github.com/stanfordnlp/dspy) `오늘`
+- **[CARD 02 | Stanford NLP]** [DSPy - 프롬프트 엔지니어링 대신 선언적 프로그래밍과 자동 최적화](https://github.com/stanfordnlp/dspy) `오늘`
   - 💡 **핵심 요약**: 취약한 자연어 프롬프트 작성에서 벗어나, 파이썬 서명(Signatures)과 모듈(Modules)로 AI 파이프라인을 조립하고 컴파일러(Teleprompter)가 예시와 프롬프트를 자동 최적화하는 패러다임입니다.
   - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
-- **[CARD 05 | Google DeepMind / 학계]** [Speculative Decoding (추측 디코딩) - 무손실 3배 추론 가속 기법](https://arxiv.org/abs/2211.17192) `오늘`
+- **[CARD 03 | Google DeepMind / 학계]** [Speculative Decoding (추측 디코딩) - 무손실 3배 추론 가속 기법](https://arxiv.org/abs/2211.17192) `오늘`
   - 💡 **핵심 요약**: 소형 드래프트 모델(Draft Model)이 여러 토큰을 초고속으로 추측 생성하고, 주 타깃 모델이 단 한 번의 순방향 연산으로 이를 병렬 검증함으로써 정확도 손실 없이 디코딩 속도를 2~3배 단축합니다.
   - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
-- **[CARD 06 | Stanford / Princeton]** [DPO & SimPO - 보상 모델 없는 다이렉트 선호도 정렬 기법](https://github.com/eric-mitchell/direct-preference-optimization) `오늘`
+- **[CARD 04 | Stanford / Princeton]** [DPO & SimPO - 보상 모델 없는 다이렉트 선호도 정렬 기법](https://github.com/eric-mitchell/direct-preference-optimization) `오늘`
   - 💡 **핵심 요약**: 강화학습 기반 RLHF의 복잡한 보상 모델 학습 및 PPO 샘플링 루프를 수학적으로 치환하여, 단순 교차 엔트로피 손실 함수만으로 인간 선호 데이터셋을 직접 학습하는 정렬 기법입니다.
   - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
+- **[CARD 05 | Ollama / Georgi Gerganov]** [Ollama & llama.cpp - 로컬 GGUF 양자화 모델 고성능 런타임](https://github.com/ollama/ollama) `오늘`
+  - 💡 **핵심 요약**: 순수 C/C++ 기반의 llama.cpp 엔진을 백엔드로 삼아, macOS의 Metal 및 일반 GPU 환경에서 외부 클라우드 통신 없이 오픈소스 LLM을 원클릭으로 패키징하고 로컬 서빙하는 도구입니다.
+  - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
+- **[CARD 06 | NVIDIA]** [TensorRT-LLM & FP8 Quantization - 엔비디아 GPU 전용 추론 컴파일러](https://github.com/NVIDIA/TensorRT-LLM) `오늘`
+  - 💡 **핵심 요약**: 엔비디아 텐서 코어(Tensor Cores) 하드웨어에 최적화된 최신 FP8 양자화, In-flight Batching, 커스텀 FlashAttention 커널을 결합하여 데이터센터급 최대 연산 처리량을 제공하는 추론 가속 라이브러리입니다.
+  - 🏷️ **키워드**: #엔비디아 #프론티어LLM #AI툴
 
 --------------------------------------------------------------------------------
 
@@ -111,68 +111,68 @@
 
 ### 📊 글로벌 증시 히트맵 & 주요 지표 (US & KR Stock Heatmaps)
 - **🇺🇸 미국 S&P 500 / NASDAQ**: **S&P 500**: 7,182.78 (-0.25%) | **NASDAQ**: 23,585.80 (-0.62%) | **Dow Jones**: 50,182.95 (+0.33%) | **SOX 반도체**: 8,774.86 (-0.65%)
-  - 📈 시장 등락: 상승 10 / 하락 10 | 🔥 최고: Eli Lilly (+3.15%) | 💧 최저: Micron (-11.01%)
-- **🇰🇷 한국 KOSPI / KOSDAQ**: **KOSPI**: 4,782.05 (-4.47%) | **KOSDAQ**: 669.40 (+0.53%) | **USD/KRW**: 1,342.78 (+0.01%)
-  - 📈 시장 등락: 상승 8 / 하락 12 | 🔥 최고: SK하이닉스 (+5.24%) | 💧 최저: 현대모비스 (-4.43%)
+  - 📈 시장 등락: 상승 6 / 하락 14 | 🔥 최고: Meta (+3.40%) | 💧 최저: Micron (-4.53%)
+- **🇰🇷 한국 KOSPI / KOSDAQ**: **KOSPI**: 4,725.29 (+0.59%) | **KOSDAQ**: 682.28 (+4.86%) | **USD/KRW**: 1,343.28 (+0.02%)
+  - 📈 시장 등락: 상승 15 / 하락 5 | 🔥 최고: 에코프로비엠 (+7.40%) | 💧 최저: 신한지주 (-2.13%)
 
 ### 📈 1. 글로벌 거시 경제 & 금융 지표 (Macro Economy & Markets)
-- **[CARD 01 | 한국경제]** [[속보] 한국은행, 기준금리 연 3.25%로 0.25%P 인상](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NVXdqanBRdjZzVnI1Q3cxQlFEa0lRS1FEbjh5cjNUZ1pKNDlNQTVNMk9BMFRPNXAxMURqRDlYVkdpUmozTGNSQ185eThERHA0QzZKRExoYkZsUQ?oc=5) `16분 전`
-  - 💡 **핵심 요약**: 한국경제 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
+- **[CARD 01 | 생글생글]** [[시사 경제용어 따라잡기]관세할당제도란?](https://news.google.com/rss/articles/CBMiW0FVX3lxTE82a3pSbGxJRW1aWndPd2h1cFNSS1BsLTF2T0htaFQyNmVOYXgwVVk1UDU1cF94YkdWVHhhbzhHVmkySFJZNGtzb3NLbzFXVURQSVM0VEFzNWNUNHc?oc=5) `18분 전`
+  - 💡 **핵심 요약**: 생글생글 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
+  - 🏷️ **키워드**: #글로벌경제 #금리환율 #금융시장
+- **[CARD 02 | KB Think]** [S&P500 선물, 추수감사절 휴장 후 상승세…美 국채금리↑](https://news.google.com/rss/articles/CBMickFVX3lxTE1sZVpSNmFaT0xLNGIxa0piTlNoVWlLM0pWOFd6aWNUY2RDWDdWeXFwejZleUtUaVRUeV9ydmh2MGVMb2Y2N3gyN2R4eGhDYlV3VVlOcUdULU1pWVRaRXpDSFliTHByRW5QUl9KeW8xWGxFUQ?oc=5) `21분 전`
+  - 💡 **핵심 요약**: KB Think 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
   - 🏷️ **키워드**: #기준금리 #글로벌경제 #금리환율
-- **[CARD 02 | JTBC]** [[속보] 한은, 기준금리 연 3.25%로 0.25%p 인상](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhUFNCano5WTdBb3BLRGpEUjNJMTl1RF80Y2poMGRfS1pvRjNUUjUyeHFfUTRzWUhhRDNIdzVxT1A2S09WQVprdFFYb3BmMFRULXNRRA?oc=5) `18분 전`
-  - 💡 **핵심 요약**: JTBC 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
-  - 🏷️ **키워드**: #기준금리 #글로벌경제 #금리환율
-- **[CARD 03 | 에너지경제신문]** [[속보] 지속되는 한은의 ‘호미질’…기준금리 25bp 인상](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ROWZjU0RGdWp0NVFYMEs4Y25kVVU5ZWVxVllzU0FtN1c1ZHVWcHhEemk5UHlkdnlUc1NqdnIxNndOQ0xYS2RqVmVDeTNkRTBXVHJVUlZMdGlDRTg?oc=5) `18분 전`
-  - 💡 **핵심 요약**: 에너지경제신문 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
-  - 🏷️ **키워드**: #기준금리 #글로벌경제 #금리환율
-- **[CARD 04 | 매일경제 마켓]** [[속보] 한은, 기준금리 연 3.25%로 인상…“올해만 세 번째 올려”](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nT2tJTUtUbkRESW9yWVRoeGFaMVVXM0p3Q1dWM2RvRldyRGFlWGtFbW9VZ1NhclQzREdVbE05cENMbnplbTNKa0xVd2lsemlnZFE?oc=5) `19분 전`
-  - 💡 **핵심 요약**: 매일경제 마켓 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
-  - 🏷️ **키워드**: #기준금리 #글로벌경제 #금리환율
-- **[CARD 05 | 중앙일보]** [[속보] 한은 기준금리 3%→3.25% 인상…다시 긴축 박차 가한다](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYdnFnalE1WGVnc3llMlp1X282clpWS19jWmJmQjdEeC1sZzRoUjdSRXh3cWNvd3kwWmxjS293MWlTNTdQU0V0N0Q5NGZLV2F6NTNLS2RR?oc=5) `19분 전`
-  - 💡 **핵심 요약**: 중앙일보 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
-  - 🏷️ **키워드**: #기준금리 #매크로경제 #글로벌경제
-- **[CARD 06 | 연합뉴스TV]** [[속보] 한국은행, 기준금리 인상…연 3.25% 결정](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmS0JRVkJlRm5zTUxvdDRMY040WWtidk92YkpyckFpZGp6MkJNcWtuT1JrZTlJNHNVTGNpSml0Um83UGdGeldFem5zNk1SZk8tVWpRTzU0dVVvZmNXQ0FJTE5kLWttWXc?oc=5) `19분 전`
-  - 💡 **핵심 요약**: 연합뉴스TV 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
-  - 🏷️ **키워드**: #기준금리 #글로벌경제 #금리환율
+- **[CARD 03 | 전자신문]** [코스피, 상승 출발 후 4700선서 등락…코스닥 3.9%↑](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BZnhsTDVucTIwLTl2dWtSOXY5UFByX1BkZWp4WVlzT2h2QjlRVEtLakdPSFdUdmVxRkpmX3ZFMzczeUpWZDNqemJjcDR3Zw?oc=5) `25분 전`
+  - 💡 **핵심 요약**: 전자신문 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
+  - 🏷️ **키워드**: #글로벌증시 #글로벌경제 #금리환율
+- **[CARD 04 | YTN]** [코스피, 강보합세로 개장..."글로벌 증시 강세"](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IU2RWVmpRdGhRTTVER0pucnJpWjZPWVJLdWV3Y1g2N0VZN3B1SlNocXE1a21QQ3NndkRYOF95NTJMdDBtcEhYMUlUWTZWYkFLWml1bFJ3TTh1Vi1pb3c?oc=5) `27분 전`
+  - 💡 **핵심 요약**: YTN 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
+  - 🏷️ **키워드**: #글로벌증시 #글로벌경제 #금리환율
+- **[CARD 05 | 연합인포맥스]** [코스피 상승 출발 후 하락 전환…증안펀드 기대 속 4,700선 공방](https://news.google.com/rss/articles/CBMicEFVX3lxTE5JMG5MNVpwenV0TUYxX3dmQnR4Vm5SckcwQkVweE5Rcl82SjQxaWxlTzBtM3F5ekpVdEdaSElJWGswa0FlcHNuNGdISy0tM0Y0XzdjbnIydGJJc21YZlhjZUlHcExWVkN4dXQ3WFZYSkU?oc=5) `27분 전`
+  - 💡 **핵심 요약**: 연합인포맥스 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
+  - 🏷️ **키워드**: #글로벌증시 #글로벌경제 #금리환율
+- **[CARD 06 | Chosunbiz]** [원·달러 환율, 2.5원 오른 1345.2원](https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjBUVEdhWUpkbVpDcktab0N0Skh6WU5RbURGR3ZRUnEwQmFmSWtQWnFYMUFjWks2OVVfVDY5UXp6Z1llckVTTVJsUHZwaTBrUndHXzVPbVluTUxuYnZ1aFVfX010ZWt4UTRLcTc3VHJ0OEJTenI0Z1BrVUJMYXpwSFhqeUdTdw?oc=5) `28분 전`
+  - 💡 **핵심 요약**: Chosunbiz 분석에 따르면 글로벌 금리·환율 및 거시경제 지표 변화에 따라 금융 시장의 변동성이 확대되고 있습니다. 통화 정책 방향성과 외국인 수급 흐름에 대한 면밀한 점검이 필요한 시점입니다.
+  - 🏷️ **키워드**: #원달러환율 #글로벌경제 #금리환율
 
 ### 🛡️ 2. 군사 · 국방 안보 & 지정학 이슈 (Military & Defense)
-- **[CARD 01 | 천지일보]** [인텔리빅스 ‘빅스올캠’, 국정원 보안기능 확인서 획득… 국방·공공시장 확대](https://news.google.com/rss/articles/CBMiakFVX3lxTFBVWmo2OVJ0bW5URXZLc2ZoSXl6Z1JFMHpRYVlCVkM2YUUxX1Fvakx3Nk1xaXBQckozWEVQMzJZU2ZPeGw2NS1NRjd2OWpaUFJQOC1ZU2tRVm9KbWFyX2JFbExRcW5LbHFrc2c?oc=5) `15분 전`
-  - 💡 **핵심 요약**: 천지일보 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
-  - 🏷️ **키워드**: #글로벌방산 #국방안보 #지정학
-- **[CARD 02 | 아시아경제]** [순천시, 조선·해양 기반 활용 방위산업 육성 나선다](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4eXpmMkRXNFlzUUJNeThFbTc3OGhCQkYzSjN4OFRoczZYZGZWX1FaSmpoWnN0cTZtYmlqUzU5SXVpWGtyN1FBeWl5S1FkdUlxQ2lQcDR4LTFZUkotQXNsQQ?oc=5) `23분 전`
+- **[CARD 01 | 아시아경제]** ['성장역설' 항공우주·방위산업, 납품·포트폴리오 강화 필요"](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzYzM5TUVhLUtvaTBKTDlaSzdUTWxUVDdWTXJhVVZSVkpfa3RDbG5uMFFEM3U0U2NPRldnSS1YcFV6dTREMnQ2OWZPUVljWUtnektDbWtSbXM1bzh6NzA5VHdB?oc=5) `17분 전`
   - 💡 **핵심 요약**: 아시아경제 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
   - 🏷️ **키워드**: #국방안보 #글로벌방산 #지정학
-- **[CARD 03 | 인더스트리뉴스]** [경상국립대, 교육 혁신·우리말 가치 확산·K-방산 세계화 앞장](https://news.google.com/rss/articles/CBMickFVX3lxTFBvTXlkdE5wR3JYcXViLUpfWVVwSlhUTGpwVFAwaE5wbG1JbFVEWHhoTmlNLUlWbURhUzNLTU0tUzREYTRfMWRON21iQWF3SWIxZWpWVlluVDVWRm1LaXRDRFV5QU1wUTR5MVY0a29nMDhOUQ?oc=5) `29분 전`
-  - 💡 **핵심 요약**: 인더스트리뉴스 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
+- **[CARD 02 | 연합뉴스]** [우크라 "레이저 무기로 러 제트 추진형 드론 첫 격추"](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wU3QxLTdSZGt0M0ZuTUVFU1pFanBDVEV3b1BMd1o1S2NWbE9QT0Fzc21XNmtEOUJvM2QwT21Ud0RvZ0tIX21GR1E2T0tmWVpzRnYyNzV0OVVTRmvSAWBBVV95cUxNS3NFQkxQT2VjeHk4WGU5bU1Tc1hrOVF0NUtDNG5UZTNDR2lqd3lCbEVwUFlwMGxzbWgyZXFleE8tSDc3VmU4MlNoNEhnXzhjc3FDZ2JmQ0hhYkxnajNwcEU?oc=5) `21분 전`
+  - 💡 **핵심 요약**: 연합뉴스 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
   - 🏷️ **키워드**: #글로벌방산 #국방안보 #지정학
-- **[CARD 04 | SPN 서울평양뉴스]** [방사청-기품원, 국방표준화 사업 세미나…'민·군 성과 공유](https://news.google.com/rss/articles/CBMia0FVX3lxTE1MTHNRTUFfbVZwV0pBTEcwWUQzVG91YnZfb1ZNQ0EtUFlTVVN5cEV0Qk04b2kzLXBtbjZIZzlGeTUxYmZfd2p6NGY2dHJaR19FbVlFRi1Sb0NGaVFkVGlvbXRaZ0VLWDRDMGdj?oc=5) `34분 전`
-  - 💡 **핵심 요약**: SPN 서울평양뉴스 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
+- **[CARD 03 | 전자신문]** [스페이스뱅크, 성균관대서 국방 피지컬 AI 교육…음성으로 무인체계 임무 지시](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xOVFRUDgzbG5zSGI5ME1jVHQ1cWZSUlQ0SDY3aVFXQkU3NlI2YThyUzZXeS03SjdsV1g0T3YtODEzRGlFTEoyUUpQZG00Zw?oc=5) `26분 전`
+  - 💡 **핵심 요약**: 전자신문 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
   - 🏷️ **키워드**: #글로벌방산 #국방안보 #지정학
-- **[CARD 05 | 한국섬유신문]** [섬개연, 용융·적하 방지 전투복 국방 혁신제품 지정](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWbHhzY0o3MVJkdEttN2Z0SFJFWTYtdzBUTnVFQ2xkeUkydHE5dlFoMUlsekZ3YXVKcG9pN1FsNjZkb3pJcWZYODQ3WkxmNnMzMnlIZGh4eEs3cUEtZkdnOExUQjJyOGFB?oc=5) `40분 전`
-  - 💡 **핵심 요약**: 한국섬유신문 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
+- **[CARD 04 | 경남뉴스투데이]** [KAI, 품질 혁신으로 K-방산 위상 높여... 국가품질경영대회 7개 상 수상](https://news.google.com/rss/articles/CBMickFVX3lxTE5BVWZPYzc3QmN5YzF1RGcyOVpDbGhpb2pMTUNnQ25pcy1ncHIyV2NxNi1HYkl1RXdEcUV4elF6Q3hFTHd3U3pMLTJVRVJvczREbGR1Sy1ZRzZaXy1XYk9GMWhGeFVsXzU5TU9vNHlRcUZYQQ?oc=5) `31분 전`
+  - 💡 **핵심 요약**: 경남뉴스투데이 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
   - 🏷️ **키워드**: #글로벌방산 #국방안보 #지정학
-- **[CARD 06 | 문화일보]** [방사청·기품원, 국방 표준화 발전방향 모색…“民·軍 규격 표준화사업 연구성과 발표”](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ET0xlSUlZQWtZY0k4TnFvTGNDSThsenpYSk1hRzlCRTdIOVVRa3JHUVI4ZnFuOHMxTVNTWDA3RFRsMnd0R3ZVSno4VGJySHp1?oc=5) `43분 전`
-  - 💡 **핵심 요약**: 문화일보 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
+- **[CARD 05 | 매일경제 마켓]** [[게시판] 국방과학연구소, 대한민국 내부통제경영대상 '대상'](https://news.google.com/rss/articles/CBMiUkFVX3lxTE43NVVFUHZFSjJZMXYtbnEzeFNEQnVFeXdOalRIZXJ3ZmhZeFVERWEwNEFHSW5EMjJlcFZydGZVZk8yb3l5eWEwN0E1bHRwanpzd0E?oc=5) `36분 전`
+  - 💡 **핵심 요약**: 매일경제 마켓 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
   - 🏷️ **키워드**: #글로벌방산 #국방안보 #지정학
+- **[CARD 06 | 연합뉴스]** ["지중해로 확전 안돼" 리비아 내 우크라 도발에 주변국 부글](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SVy1DcldZM054amZFSHBqQ3ltaW51VTVMcEN2UXZmYWV1bWxQamVGTi1WSzNNNjB4a0NlU0JkRS16R0lzcTN1a19OWkZ3cG5ON2lmVVdZcU9NeGfSAWBBVV95cUxQNjJDb3ZRRmF2aUVmM2g0cDFNZ1c0WXVmb2ctWWx6c20ycEtaWmZva1dXUGszVkNYZEF5ckJGcElqdUJiVU1JX1h6dV84LUE2WGxNS3Voam9faFFnNVROTlI?oc=5) `58분 전`
+  - 💡 **핵심 요약**: 연합뉴스 보도 기준, 국제 국방·안보 및 방산 협력 분야에서 주요 움직임이 포착되었습니다. 지역 안보 지형 변화와 방위산업 공급망 파트너십 강화가 핵심 의제로 다뤄지고 있습니다.
+  - 🏷️ **키워드**: #국방안보 #글로벌방산 #지정학
 
 ### 🌍 3. 국제 외교 & 글로벌 정세 (World Diplomacy)
-- **[CARD 01 | 조선일보]** [우크라와 외교 갈등이 ‘카디즈 부메랑’으로 돌아왔다](https://news.google.com/rss/articles/CBMiekFVX3lxTE5sMm1MNm9WZ1BuY3o3WkRUbHphX3FLMGl4SkUwZzJSUVJ1UF9zcG5idENvVXltakhaWVZTU01jalRzbVFwTEw2eHdPbEdSYnB5MUtsWVYzd2VPYU1DU0VrS0VNTmxfMVFsVGxXS2tsWU5LRG5GR2x3TUNB?oc=5) `14분 전`
-  - 💡 **핵심 요약**: 조선일보에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
+- **[CARD 01 | 서울경제TV]** [현대차 정몽구 재단, 유엔 장애인권리협약 20주년 맞아 인권포럼 개최](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1heDJIMG85eGJJdW5jZm13UTJtTWMwZlBKRXBhUEVHVjVUUERIcng2UU1aTGp2T05tTFJ0LWlhMzNWcEdSb001RUNrbDd1VDRJTzVRRlNGenYtSTdiZGlOSlVPY1g?oc=5) `13분 전`
+  - 💡 **핵심 요약**: 서울경제TV에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
   - 🏷️ **키워드**: #정상외교 #국제외교 #글로벌정세
-- **[CARD 02 | 뉴시스]** [유엔, 가자 뇌수막염 증가와 서안 주민 축출에 "경고"](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBydkRFNFlHa2pmUGRZX2lCR3BxajEwV1dYUlFQZUNBSTRDZXd0eWlMNGJQZTl3UHdGOXNHeWd3VTM3U2tjTTBoVkFzX3Zza2ltUGV4RXFhRmQ0Vk8yWk9BN9IBeEFVX3lxTE5EYkxjTXdhNW5RQ0EyMmFEbmpTcWFLbS02OUpuNVhWLXF6cDNyU0JUUUstTWJ3NmNOZmdzaWhkZnpCLVgtNTEweGdxVm1ESkdHdEEtR2g4R3gySUZNZzlYVlAxTVVHLV9iOExsejlFMVgxaGZVanQyZA?oc=5) `29분 전`
-  - 💡 **핵심 요약**: 뉴시스에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
-  - 🏷️ **키워드**: #정상외교 #국제외교 #글로벌정세
-- **[CARD 03 | 매일일보]** ['中 대미 공작 제안' 의혹…국정원 "전혀 사실 아니다"](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GMHhYUzNvOWZ5NkEtQjM1c3dvdGxNVXpFWFJ3LU4ydWZ2OEtmaHlTNVJxTXVwSkFhOUxLUkl1UndWYW1jS3VPOU5lc3QyRXkwRl9ORzZmdVplME1zUUp3OFlBdmY?oc=5) `48분 전`
-  - 💡 **핵심 요약**: 매일일보에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
+- **[CARD 02 | 여성신문]** [살인율은 낮아지는데… 여성살해는 왜 더디게 줄어드나](https://news.google.com/rss/articles/CBMib0FVX3lxTFAzODdvLXRxZS1ocmdIWDZJaW1udThGMjRUZTRLNS1OODl5dlhwYlJrVHRmOUc1aXVLaDBJVkJGMHVTYkIzZ0JJeVZua1Q4UFc2VUF3aUhhWWZVclNDNHBRemdBTDNTdThJbHFvejZVNNIBc0FVX3lxTE1qYVB3akNEdEp0dVZnUVQ4dnZ2WjkxRW95Rjg4M3E4VWVTWFFjaWVoU3Mxd2lxZXM3V21rLW84N25PSWdSeHVKd3EyRVJsSFZac05KZC1KVTBRV3A3dzRmOE05WHo5aEZyZmpWZmJCSmhHdUE?oc=5) `17분 전`
+  - 💡 **핵심 요약**: 여성신문에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
   - 🏷️ **키워드**: #국제외교 #글로벌정세 #정상회담
-- **[CARD 04 | LG헬로비전]** [안동컨벤션뷰로, 8개 외교공관 초청 팸투어](https://news.google.com/rss/articles/CBMickFVX3lxTE1hbC1VT0FUWmJxUVhETWJZZXBNRlhZVGFUZ3h1OU9kcGQ0XzJUcTBJTWVRQ2ZPSTRGVGlHTG03U3BUMHJ5NHc4N09lb1g3cDZpT0RGX05mYUlDbWp6aWlRX0h4RVVoSUFkcEtqdUp0ZVpJQdIBdkFVX3lxTE5ULUZLb2gtZTRUTXVyQ2VQV3RzUi12cnFmemI5X2tsdkVqVlFETkRuLU02dVdfTUxaMERUcUprLWVRT2ZSREJVVmY2aTMzdlpIV1hKbGxfOUxPa2R2aURxc2dRd2NQYmhRbmI4RldMajdLMDcwUkE?oc=5) `57분 전`
-  - 💡 **핵심 요약**: LG헬로비전에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
+- **[CARD 03 | 해사신문]** [해수부, 2028년 부산 유엔해양총회 성공 개최 위한 외교 협력 강화](https://news.google.com/rss/articles/CBMia0FVX3lxTE9fdnE2QjhmTkJOaGJNUDVvaW5pSXJXLVh6TmtWU0VOM05ReF9ZS19MbmNLZTktR0s2WFlEa3pDOXRjb0NUdkR6QjNFWjdHSTRCeW0wd3NHODlLdVJ4enZWWi1XQTBqSXRNNEk0?oc=5) `17분 전`
+  - 💡 **핵심 요약**: 해사신문에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
   - 🏷️ **키워드**: #정상외교 #국제외교 #글로벌정세
-- **[CARD 05 | 워터저널]** [[기후부] 제31차 유엔기후변화협약 당사국총회가 남긴 과제, 국민과 함께 답 찾는다](https://news.google.com/rss/articles/CBMickFVX3lxTE55bnNicVpRN2Itd09ybXlnM25lQzJyaENMczROc1NYMXhMQ3M4OVcyVFdqREUtRlV2bzRSTmx4ZjhiOEpQOHJtMVpuWnR0SkMwYmdBaUkxM3hmTHBMR19tNHFKNFRhRTBrRlZ6ekptUFB1QdIBdkFVX3lxTFA5OXhSTG9XbGtnbWJsLW85YUFhdExoQUxPeEhwQU5WZmszcEdhRW1fSlhxckJKbDFXUmtmanVuaXhCb0MtRzZGQWs1cHhxc3ctUmdMSEkwbWVrV1V4VjYzNUk5eXI0dmtFUjJldDNvNmZOeUppTGc?oc=5) `1시간 전`
-  - 💡 **핵심 요약**: 워터저널에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
+- **[CARD 04 | 푸드아이콘]** [농식품부·aT, 뉴욕서 각국 외교사절 대상 김장 체험행사… K-발효식품 음식 외교 펼쳐](https://news.google.com/rss/articles/CBMibEFVX3lxTFAtU0ExUnBZMkJoMXdhY0xwMDR4QVd3SFVxY19nN281YW45UlZQU1o4WjBCRTBYd1k2NVNJOHA0Mnc4SjRSbVdXbkg0ZnVhNUhCWmw1VmdReUsyUEMzTnlQTV9KaXpNaDY4U3ZVbA?oc=5) `26분 전`
+  - 💡 **핵심 요약**: 푸드아이콘에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
   - 🏷️ **키워드**: #정상외교 #국제외교 #글로벌정세
-- **[CARD 06 | 누리일보]** [외교부, 한-오만 외교장관회담](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FWERoUnJHZzlkTHVISlR3OXczT1NrR1pfbjQ4VGlvTk5qWllZZG82cHp6RUpLXzBMOExCWDllV1RSZXNsaVZocDNBQ1RvV2dHVDY5ODVKemloTEIy?oc=5) `1시간 전`
-  - 💡 **핵심 요약**: 누리일보에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
+- **[CARD 05 | 한겨레]** [이란 외교장관, 조현에 “외국군 주둔은 분쟁 범위 확대”](https://news.google.com/rss/articles/CBMic0FVX3lxTE5wRkc3NjhISWpnTlJ5MTNMRGlfaVRNbG5nRnpfbWJuZFE0UkRnbHZ6ZV8wanduUVFCdGxTNF9NeUVBeUs1cVBneHEzZU9icG9rSTN3dFRCZU9EcWpTWUpJb3lTdWFEWkNYNmY5MTBxUTFfY00?oc=5) `26분 전`
+  - 💡 **핵심 요약**: 한겨레에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
+  - 🏷️ **키워드**: #지정학안보 #정상외교 #국제외교
+- **[CARD 06 | 매일신문]** [유엔 주재 각국 외교사절, 뉴욕서 김장 체험](https://news.google.com/rss/articles/CBMiYkFVX3lxTE11VFVrLXpIeFNCUVJXOHVQUWQwbW9aQVE0LUxnaFpZd2RPTWNjUWw5c1dQQlIxN1BjRVRrVXZDdjZkenBza3RyQzRwZ0N3aHhMSUdYbkRGeF80V2hQaXZZeGln?oc=5) `58분 전`
+  - 💡 **핵심 요약**: 매일신문에서 보도한 글로벌 외교·국제 정세 핵심 뉴스입니다. 주요국 간 정상 외교와 전략적 소통이 이어지며 향후 국제 질서와 통상 환경에 주요 변수로 작용할 전망입니다.
   - 🏷️ **키워드**: #정상외교 #국제외교 #글로벌정세
 
 --------------------------------------------------------------------------------
@@ -180,9 +180,9 @@
 ## 📄 [SECTION 3] 💡 오늘의 1분 브리핑 & 핵심 시사점
 
 ### ⚡ 오늘 아침 꼭 알아야 할 3대 헤드라인 카드
-1. **AI/기술**: 美 예측시장 칼시 "오픈AI 상장, 내년 상반기 가능성 28%"
-2. **경제/금융**: [속보] 한국은행, 기준금리 연 3.25%로 0.25%P 인상
-3. **안보/세계**: 인텔리빅스 ‘빅스올캠’, 국정원 보안기능 확인서 획득… 국방·공공시장 확대
+1. **AI/기술**: [특징주] 로봇주, 삼성전자 'CES' 휴머노이드 공개 기대.. '급등'
+2. **경제/금융**: [시사 경제용어 따라잡기]관세할당제도란?
+3. **안보/세계**: '성장역설' 항공우주·방위산업, 납품·포트폴리오 강화 필요"
 
 ### 🎯 오늘 하루 관전 포인트 (Today's Watchpoints)
 - **엔지니어링/AI**: 신규 AI 모델 성능 공개 여부 및 반도체 공급망 현황 지속 모니터링
@@ -193,6 +193,6 @@
 
 ## 🌅 [SPECIAL] 아침 긍정 명상 & 확언
 
-> **"나는 매 순간 감사하는 마음으로 오늘 하루가 주는 기적들을 맞이한다."**
+> **"나의 마음은 평온하며, 내 삶은 긍정적인 에너지로 가득 차 있다."**
 
 *이 문장을 마음속으로 3번 되뇌어 보세요. 당신의 하루가 긍정적인 에너지로 가득 찰 것입니다.*
