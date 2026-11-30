@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing for November 30, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.Lotte Innovate is attracting great attention from the global tech industry as news of its use of humanoids for parking guidance and expansion of its robot business spreads.
+At the same time, next-generation model and infrastructure trends include Neo Origin, AI inference, fostering the global GPU cloud business, and securing usage-based recurring sales, and the competition for leadership in the ecosystem is intensifying.
+In addition, in the semiconductor and cloud supply chain, market participants are focusing their attention as analyzes related to Neo Origin, AI inference, entry into the global GPU cloud, and expansion of repeat sales business are raised.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+The major paper published today is Mesh Research for Every Moment, which is highly regarded in terms of inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Epi-Vive Coding summarizes the concepts of LLM and AI Agent in one place, highlighting the changes that technological innovation will bring.
+In addition, the Builder Josh channel focused on the method created by a CTO with 10 years of deep learning experience (Genesis Lab CTO Yoo Dae-hoon) who can use the ontology in words, and delivered key implications that staff and developers should pay attention to.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are SGLang & RadixAttention - KV Cache Hierarchy Tree Reuse Inference Engine.It is an ultra-fast complex inference serving system that automatically caches common prefixes such as prompt templates, few-shot examples, and system prompts into a radix tree and responds immediately without recalculation.
+Also noteworthy are the key techniques: DSPy - declarative programming and automatic optimization instead of prompted engineering.A paradigm that moves away from writing weak natural language prompts, assembling AI pipelines with Python signatures and modules, and having the compiler automatically optimize examples and prompts.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.After maintaining the 15% tariff, investors' attention was focused on the news that platform regulations would be targeted through sanctions on digital, the United States, and Coupang.
+Looking at foreign exchange and macro indicators, we can see the emergence of term deposits in the 4% range per annum due to the increase in the base interest rate, which is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, across the industry and stock market, there is a diagnosis that the KOSPI is rising by 3% during the day and starting to recover to the 5,000 level, and differentiation by sector continues.
+
+In the field of international security and defense, news of the Swiss referendum passing relaxed arms export restrictions and the priority of defense industry over neutrality emerged as major agenda items.
+In addition, on the global defense industry and diplomatic cooperation stage, geopolitical risk management is being emphasized as the regime change in Spain and the rise of the European right wing are confirming the unrest in Ukraine.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+I am getting better and better in every way every day.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
