@@ -1,0 +1,37 @@
+hello.This is the daily morning intelligence briefing, December 1, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.It was advertised as a physical AI powerhouse, but news broke that the budget for general-purpose model development was small, attracting great attention from the global tech industry.
+In addition, as for the next-generation model and infrastructure trends, EY Hanyoung opens a physical AI verification lab, the second trend in Asia after India, and the competition for leadership in the ecosystem is intensifying.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is being focused by the Law Firm Square, the Physical AI Norm Design Seminar, and the analysis of the need for joint legislation by ministries to be institutionalized.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+Key papers released today include MultiVerse: A Benchmark Study of Using Trusted Tools for Delegating Real-World Tasks Under Harness, which is highly regarded for its inference efficiency and autonomous agent sophistication.
+
+Next, let’s look at popular tech videos on YouTube.
+First, AI Explained focused on Fable 5.2: The self-improvement loop stays in the loop, pointing out the changes that technological innovation will bring.
+The Fireship Channel also highlighted that the biggest launch in gaming history has one major flaw, providing key takeaways for executives and developers to keep an eye on.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are Unsloth & QLoRA - an ultra-lightweight LLM finetuning framework that is 2x faster.It is a lightweight tool that accelerates fine tuning speed by 2x compared to Hugging Face and reduces memory usage by up to 80% by applying a mathematically accurate, manually derived custom backpropagation GPU kernel.
+Also noteworthy are the key techniques: LangGraph & Swarm - state graph-based multi-agent control.A state machine-based agent framework that goes beyond the limitations of one-way DAG pipelines and provides complete control over circulation, branching, human-in-the-loop, and distributed checkpointing.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+먼저 금융 시장에서 가장 눈여겨볼 소식입니다. 미국 , 한국에 15% 관세 제안, 정부, 업계와 공동 대응 나선다 소식이 전해지며 투자자들의 관심이 쏠렸습니다.
+Next, looking at foreign exchange and macro indicators, net purchases of 590 billion won by the KOSPI broke the 5,300 mark during the day. A trend was detected as to whether it could run today, and it is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, in the overall industry and stock market, the Bloomberg Bank of Korea and the AI ​​bubble are also making bold price-first bets, and differentiation by sector is continuing.
+
+In the field of international security and defense, the news of LIG D&A obtaining NATO quality certification and laying the foundation for targeting the global market was highlighted as a major agenda.
+In addition, on the global defense industry and diplomatic cooperation stage, geopolitical risk management is being emphasized as Hanwha Systems wins orders for large-scale defense artificial intelligence projects and the trend of promoting intelligence in the next-generation command and control system is confirmed.
+
+The third section is the three key observation points that you must pay attention to today.
+첫째, 차세대 인공지능 에이전트 기술의 발전과 에이치비엠 포 등 맞춤형 반도체 공급망 재편 추이를 눈여겨보시기 바랍니다.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+I have infinite wisdom and strength within me to overcome any difficulty.
+I hope today is a meaningful day where you can fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
