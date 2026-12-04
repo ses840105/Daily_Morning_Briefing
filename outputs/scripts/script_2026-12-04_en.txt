@@ -1,0 +1,37 @@
+hello.This is the daily morning intelligence briefing for December 4, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.Here, news of our collaboration with OpenAI Dots is spreading beyond menu recommendations to ordering and payment, attracting great attention from the global tech industry.
+In addition, as next-generation models and infrastructure trends, the flow of LIDAR motion data Movin and Robotis and humanoid learning data MOUs continues, and the competition for leadership in the ecosystem appears to be intensifying.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on the analysis of Open AI, rejoining hands with Musk, and withdrawal of AI model supply suspension.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+The main paper published today is the language model of the False Lean 4 report: Initial decision and final proof study, which is highly evaluated in terms of inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Two Minute Papers focused on Claude's new discovery is not what you think and pointed out the changes that technological innovation will bring.
+Also, in Seongjin Shin's Work by AX channel, if you upload a document to the AI ​​agent's work automation system, the AI ​​learns?Focusing on the truth of LLM inference, embedding, and multimodality, we delivered key implications that practitioners and developers should pay attention to.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools of note are Ollama & llama.cpp - local GGUF quantization model high-performance runtime.It is a tool that uses the pure C/C++-based llama.cpp engine as a backend to package and locally serve open source LLM with one click in macOS Metal and general GPU environments without external cloud communication.
+Also worth noting are the key techniques: TensorRT-LLM & FP8 Quantization - an inference compiler dedicated to NVIDIA GPUs.It is an inference acceleration library that combines the latest FP8 quantization, in-flight batching, and a custom FlashAttention kernel optimized for NVIDIA Tensor Core hardware to provide data center-class maximum computational throughput.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.Economic pessimism, continued price burden... 61.4% negative evaluation of government economic policies, Maunjaro's supply price revealed, and news of public opinion prevailing in favor of subsidizing domestically produced batteries attracted investors' attention.
+Looking at foreign exchange and macro indicators, KOSPI broke the 5,600 mark during the day and continued to rise for 7 consecutive trading days. It is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, across the industry and stock market, differentiation by sector continues, with diagnoses related to the transfer of Korean customs analysis technology to four countries and support for analysis of outstanding items from overseas customs.
+
+In the field of international security and defense, the news of Acrylic's establishment of a defense AI development test site at Hannam University, research and development, and talent training cooperation was highlighted as a major agenda.
+In addition, on the global defense industry and diplomatic cooperation stage, the COSPO Defense Industry Council is confirming the trend of presenting a roadmap for an AI-based Korean anti-drone defense system, and geopolitical risk management is being emphasized.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+Every positive decision I make leads to great success and abundance.
+I hope today is a meaningful day where you can fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
