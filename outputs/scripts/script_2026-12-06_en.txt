@@ -1,0 +1,37 @@
+hello.This is the daily morning intelligence briefing for December 6, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.The news that Antropic, Open AI, and quantum-resistant cryptography will be moved forward to the first half of next year is drawing great attention from the global tech industry.
+In addition, as for next-generation models and infrastructure trends, Bitcoin plunges 25% weekly due to quantum fear, and Open AI and Antropic Evolution continue to trend at the $43,000 level, showing that the competition for leadership in the ecosystem is further heating up.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on the analysis that Antropic and OpenAI AI discovered mathematical vulnerabilities in Internet encryption and that it is not an immediate threat.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+The main paper published today is a study on agent geometric recognition, which is highly evaluated in terms of inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Fireship used Amazon's new open weight model, focusing on whether it can beat China and pointing out the changes that technological innovation will bring.
+In addition, the KBS documentary channel focused on the fact that AI now thinks and learns on its own.. after personally checking the AI ​​agent that is causing a stir, it delivered key implications for working-level staff and developers to pay attention to.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are vLLM & PagedAttention - zero memory fragmentation high-speed serving engines.It is an open source serving engine that eliminates KV cache memory waste when serving LLM and increases throughput by up to 24 times by introducing the PagedAttention algorithm inspired by the OS's virtual memory paging technique.
+Also noteworthy are the key techniques: GraphRAG & Corrective RAG - Knowledge Graph Combined Unsupervised Search Augmentation.To overcome the limitations of simple keywords or dense vector similarity searches, our advanced RAG architecture extracts entity and relationship graphs from unstructured text and combines community summaries to cover the entire context.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.Investors' attention was focused on the news of Korea's exports in 2027, with semiconductors expected to increase by 29.9% and non-semiconductors expected to increase by 1.5%, tariffs, and chip controls overlapping.
+Looking at foreign exchange and macro indicators, the U.S. Federal Reserve is likely to raise interest rates this week, and the employment shock is likely to lead to a tightening path next year, which is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, in the industry and stock market as a whole, differentiation by sector continues, with a diagnosis related to net purchases of 33 trillion won by individual investors in US assets due to the sharp drop in KOSPI.
+
+In the field of international security and defense, news of K-defense industry, growth slowing down due to a cliff in orders, European rearmament, and new variables in localization were highlighted as major agenda items.
+In addition, on the stage of global defense industry and diplomatic cooperation, the Russian Foreign Minister drew a red line with NATO and reaffirmed his strong stance on the Ukraine situation.Trends are being identified and geopolitical risk management is being emphasized.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a deep breath and repeat this sentence in your mind.
+I greet the miracles that this day brings with a grateful heart at every moment.
+I hope today is a meaningful day where you can fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.

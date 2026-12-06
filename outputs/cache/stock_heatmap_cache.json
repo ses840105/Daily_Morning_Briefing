@@ -1,38 +1,38 @@
 {
-  "timestamp": "2026-12-04 09:00 KST",
+  "timestamp": "2026-12-06 09:00 KST",
   "us": {
     "market_name": "미국 S&P 500 · NASDAQ 빅테크 히트맵",
     "indices": [
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7405.98,
-        "change": 4.72,
-        "change_pct": 0.06,
+        "price": 7297.07,
+        "change": -108.91,
+        "change_pct": -1.47,
         "url": "https://finance.yahoo.com/quote/^GSPC"
       },
       {
         "name": "NASDAQ",
         "symbol": "^IXIC",
-        "price": 24773.02,
-        "change": 84.01,
-        "change_pct": 0.34,
+        "price": 24186.78,
+        "change": -586.24,
+        "change_pct": -2.37,
         "url": "https://finance.yahoo.com/quote/^IXIC"
       },
       {
         "name": "Dow Jones",
         "symbol": "^DJI",
-        "price": 51156.87,
-        "change": -100.45,
-        "change_pct": -0.2,
+        "price": 50760.79,
+        "change": -396.08,
+        "change_pct": -0.77,
         "url": "https://finance.yahoo.com/quote/^DJI"
       },
       {
         "name": "SOX 반도체",
         "symbol": "^SOX",
-        "price": 10002.29,
-        "change": 375.49,
-        "change_pct": 3.9,
+        "price": 9362.48,
+        "change": -639.81,
+        "change_pct": -6.4,
         "url": "https://finance.yahoo.com/quote/^SOX"
       }
     ],
@@ -44,9 +44,9 @@
           "sector": "Big Tech · AI",
           "size_tier": "xl",
           "weight": 4.0,
-          "price": 151.72,
-          "change": -4.7,
-          "change_pct": -3.0,
+          "price": 138.81,
+          "change": -11.76,
+          "change_pct": -7.81,
           "url": "https://finance.yahoo.com/quote/NVDA"
         },
         {
@@ -55,9 +55,9 @@
           "sector": "Big Tech · AI",
           "size_tier": "xl",
           "weight": 3.8,
-          "price": 350.95,
-          "change": -0.24,
-          "change_pct": -0.07,
+          "price": 345.87,
+          "change": -0.98,
+          "change_pct": -0.28,
           "url": "https://finance.yahoo.com/quote/AAPL"
         },
         {
@@ -66,9 +66,9 @@
           "sector": "Big Tech · AI",
           "size_tier": "xl",
           "weight": 3.6,
-          "price": 476.54,
-          "change": 1.08,
-          "change_pct": 0.23,
+          "price": 450.0,
+          "change": -17.11,
+          "change_pct": -3.66,
           "url": "https://finance.yahoo.com/quote/MSFT"
         },
         {
@@ -77,9 +77,9 @@
           "sector": "Big Tech · AI",
           "size_tier": "lg",
           "weight": 2.5,
-          "price": 262.47,
-          "change": -0.01,
-          "change_pct": -0.0,
+          "price": 254.52,
+          "change": -4.26,
+          "change_pct": -1.65,
           "url": "https://finance.yahoo.com/quote/AMZN"
         },
         {
@@ -88,9 +88,9 @@
           "sector": "Big Tech · AI",
           "size_tier": "lg",
           "weight": 2.2,
-          "price": 291.63,
-          "change": -8.35,
-          "change_pct": -2.78,
+          "price": 285.39,
+          "change": -6.32,
+          "change_pct": -2.17,
           "url": "https://finance.yahoo.com/quote/GOOGL"
         },
         {
@@ -99,9 +99,9 @@
           "sector": "Big Tech · AI",
           "size_tier": "lg",
           "weight": 2.2,
-          "price": 646.3,
-          "change": -1.67,
-          "change_pct": -0.26,
+          "price": 625.7,
+          "change": -1.81,
+          "change_pct": -0.29,
           "url": "https://finance.yahoo.com/quote/META"
         }
       ],
@@ -112,9 +112,9 @@
           "sector": "Semiconductors",
           "size_tier": "lg",
           "weight": 2.0,
-          "price": 340.36,
-          "change": -1.5,
-          "change_pct": -0.44,
+          "price": 317.18,
+          "change": -26.9,
+          "change_pct": -7.82,
           "url": "https://finance.yahoo.com/quote/AVGO"
         },
         {
@@ -123,9 +123,9 @@
           "sector": "Semiconductors",
           "size_tier": "md",
           "weight": 1.8,
-          "price": 370.61,
-          "change": -7.71,
-          "change_pct": -2.04,
+          "price": 358.41,
+          "change": -17.64,
+          "change_pct": -4.69,
           "url": "https://finance.yahoo.com/quote/TSM"
         },
         {
@@ -134,9 +134,9 @@
           "sector": "Semiconductors",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 457.75,
-          "change": -5.95,
-          "change_pct": -1.28,
+          "price": 451.14,
+          "change": -39.29,
+          "change_pct": -8.01,
           "url": "https://finance.yahoo.com/quote/AMD"
         },
         {
@@ -145,9 +145,9 @@
           "sector": "Semiconductors",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 719.51,
-          "change": -12.07,
-          "change_pct": -1.65,
+          "price": 727.08,
+          "change": -34.02,
+          "change_pct": -4.47,
           "url": "https://finance.yahoo.com/quote/MU"
         },
         {
@@ -156,9 +156,9 @@
           "sector": "Semiconductors",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 166.6,
-          "change": -4.07,
-          "change_pct": -2.38,
+          "price": 161.97,
+          "change": -7.06,
+          "change_pct": -4.18,
           "url": "https://finance.yahoo.com/quote/QCOM"
         }
       ],
@@ -169,9 +169,9 @@
           "sector": "Consumer · EV",
           "size_tier": "lg",
           "weight": 2.2,
-          "price": 424.59,
-          "change": 0.13,
-          "change_pct": 0.03,
+          "price": 410.65,
+          "change": -14.11,
+          "change_pct": -3.32,
           "url": "https://finance.yahoo.com/quote/TSLA"
         },
         {
@@ -180,9 +180,9 @@
           "sector": "Consumer · EV",
           "size_tier": "md",
           "weight": 1.2,
-          "price": 126.64,
-          "change": -0.71,
-          "change_pct": -0.56,
+          "price": 126.76,
+          "change": 0.72,
+          "change_pct": 0.57,
           "url": "https://finance.yahoo.com/quote/WMT"
         },
         {
@@ -191,9 +191,9 @@
           "sector": "Consumer · EV",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 1090.29,
-          "change": 13.23,
-          "change_pct": 1.23,
+          "price": 1105.04,
+          "change": 9.78,
+          "change_pct": 0.89,
           "url": "https://finance.yahoo.com/quote/COST"
         }
       ],
@@ -204,9 +204,9 @@
           "sector": "Finance",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 575.96,
-          "change": 2.24,
-          "change_pct": 0.39,
+          "price": 581.95,
+          "change": 7.49,
+          "change_pct": 1.3,
           "url": "https://finance.yahoo.com/quote/BRK-B"
         },
         {
@@ -215,9 +215,9 @@
           "sector": "Finance",
           "size_tier": "md",
           "weight": 1.4,
-          "price": 325.1,
-          "change": 0.99,
-          "change_pct": 0.31,
+          "price": 317.85,
+          "change": -3.06,
+          "change_pct": -0.95,
           "url": "https://finance.yahoo.com/quote/JPM"
         },
         {
@@ -226,9 +226,9 @@
           "sector": "Finance",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 433.11,
-          "change": 8.14,
-          "change_pct": 1.92,
+          "price": 430.97,
+          "change": 0.64,
+          "change_pct": 0.15,
           "url": "https://finance.yahoo.com/quote/V"
         }
       ],
@@ -239,9 +239,9 @@
           "sector": "Health · Energy",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 1410.55,
-          "change": 33.61,
-          "change_pct": 2.44,
+          "price": 1424.07,
+          "change": 33.12,
+          "change_pct": 2.38,
           "url": "https://finance.yahoo.com/quote/LLY"
         },
         {
@@ -250,9 +250,9 @@
           "sector": "Health · Energy",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 359.25,
-          "change": 8.65,
-          "change_pct": 2.47,
+          "price": 362.16,
+          "change": -0.81,
+          "change_pct": -0.22,
           "url": "https://finance.yahoo.com/quote/UNH"
         },
         {
@@ -261,9 +261,9 @@
           "sector": "Health · Energy",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 163.06,
-          "change": 0.95,
-          "change_pct": 0.59,
+          "price": 162.3,
+          "change": 0.93,
+          "change_pct": 0.58,
           "url": "https://finance.yahoo.com/quote/XOM"
         }
       ]
@@ -275,9 +275,9 @@
         "sector": "Big Tech · AI",
         "size_tier": "xl",
         "weight": 4.0,
-        "price": 151.72,
-        "change": -4.7,
-        "change_pct": -3.0,
+        "price": 138.81,
+        "change": -11.76,
+        "change_pct": -7.81,
         "url": "https://finance.yahoo.com/quote/NVDA"
       },
       {
@@ -286,9 +286,9 @@
         "sector": "Big Tech · AI",
         "size_tier": "xl",
         "weight": 3.8,
-        "price": 350.95,
-        "change": -0.24,
-        "change_pct": -0.07,
+        "price": 345.87,
+        "change": -0.98,
+        "change_pct": -0.28,
         "url": "https://finance.yahoo.com/quote/AAPL"
       },
       {
@@ -297,9 +297,9 @@
         "sector": "Big Tech · AI",
         "size_tier": "xl",
         "weight": 3.6,
-        "price": 476.54,
-        "change": 1.08,
-        "change_pct": 0.23,
+        "price": 450.0,
+        "change": -17.11,
+        "change_pct": -3.66,
         "url": "https://finance.yahoo.com/quote/MSFT"
       },
       {
@@ -308,9 +308,9 @@
         "sector": "Big Tech · AI",
         "size_tier": "lg",
         "weight": 2.5,
-        "price": 262.47,
-        "change": -0.01,
-        "change_pct": -0.0,
+        "price": 254.52,
+        "change": -4.26,
+        "change_pct": -1.65,
         "url": "https://finance.yahoo.com/quote/AMZN"
       },
       {
@@ -319,9 +319,9 @@
         "sector": "Big Tech · AI",
         "size_tier": "lg",
         "weight": 2.2,
-        "price": 291.63,
-        "change": -8.35,
-        "change_pct": -2.78,
+        "price": 285.39,
+        "change": -6.32,
+        "change_pct": -2.17,
         "url": "https://finance.yahoo.com/quote/GOOGL"
       },
       {
@@ -330,9 +330,9 @@
         "sector": "Big Tech · AI",
         "size_tier": "lg",
         "weight": 2.2,
-        "price": 646.3,
-        "change": -1.67,
-        "change_pct": -0.26,
+        "price": 625.7,
+        "change": -1.81,
+        "change_pct": -0.29,
         "url": "https://finance.yahoo.com/quote/META"
       },
       {
@@ -341,9 +341,9 @@
         "sector": "Semiconductors",
         "size_tier": "lg",
         "weight": 2.0,
-        "price": 340.36,
-        "change": -1.5,
-        "change_pct": -0.44,
+        "price": 317.18,
+        "change": -26.9,
+        "change_pct": -7.82,
         "url": "https://finance.yahoo.com/quote/AVGO"
       },
       {
@@ -352,9 +352,9 @@
         "sector": "Semiconductors",
         "size_tier": "md",
         "weight": 1.8,
-        "price": 370.61,
-        "change": -7.71,
-        "change_pct": -2.04,
+        "price": 358.41,
+        "change": -17.64,
+        "change_pct": -4.69,
         "url": "https://finance.yahoo.com/quote/TSM"
       },
       {
@@ -363,9 +363,9 @@
         "sector": "Semiconductors",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 457.75,
-        "change": -5.95,
-        "change_pct": -1.28,
+        "price": 451.14,
+        "change": -39.29,
+        "change_pct": -8.01,
         "url": "https://finance.yahoo.com/quote/AMD"
       },
       {
@@ -374,9 +374,9 @@
         "sector": "Semiconductors",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 719.51,
-        "change": -12.07,
-        "change_pct": -1.65,
+        "price": 727.08,
+        "change": -34.02,
+        "change_pct": -4.47,
         "url": "https://finance.yahoo.com/quote/MU"
       },
       {
@@ -385,9 +385,9 @@
         "sector": "Semiconductors",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 166.6,
-        "change": -4.07,
-        "change_pct": -2.38,
+        "price": 161.97,
+        "change": -7.06,
+        "change_pct": -4.18,
         "url": "https://finance.yahoo.com/quote/QCOM"
       },
       {
@@ -396,9 +396,9 @@
         "sector": "Consumer · EV",
         "size_tier": "lg",
         "weight": 2.2,
-        "price": 424.59,
-        "change": 0.13,
-        "change_pct": 0.03,
+        "price": 410.65,
+        "change": -14.11,
+        "change_pct": -3.32,
         "url": "https://finance.yahoo.com/quote/TSLA"
       },
       {
@@ -407,9 +407,9 @@
         "sector": "Consumer · EV",
         "size_tier": "md",
         "weight": 1.2,
-        "price": 126.64,
-        "change": -0.71,
-        "change_pct": -0.56,
+        "price": 126.76,
+        "change": 0.72,
+        "change_pct": 0.57,
         "url": "https://finance.yahoo.com/quote/WMT"
       },
       {
@@ -418,9 +418,9 @@
         "sector": "Consumer · EV",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 1090.29,
-        "change": 13.23,
-        "change_pct": 1.23,
+        "price": 1105.04,
+        "change": 9.78,
+        "change_pct": 0.89,
         "url": "https://finance.yahoo.com/quote/COST"
       },
       {
@@ -429,9 +429,9 @@
         "sector": "Finance",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 575.96,
-        "change": 2.24,
-        "change_pct": 0.39,
+        "price": 581.95,
+        "change": 7.49,
+        "change_pct": 1.3,
         "url": "https://finance.yahoo.com/quote/BRK-B"
       },
       {
@@ -440,9 +440,9 @@
         "sector": "Finance",
         "size_tier": "md",
         "weight": 1.4,
-        "price": 325.1,
-        "change": 0.99,
-        "change_pct": 0.31,
+        "price": 317.85,
+        "change": -3.06,
+        "change_pct": -0.95,
         "url": "https://finance.yahoo.com/quote/JPM"
       },
       {
@@ -451,9 +451,9 @@
         "sector": "Finance",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 433.11,
-        "change": 8.14,
-        "change_pct": 1.92,
+        "price": 430.97,
+        "change": 0.64,
+        "change_pct": 0.15,
         "url": "https://finance.yahoo.com/quote/V"
       },
       {
@@ -462,9 +462,9 @@
         "sector": "Health · Energy",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 1410.55,
-        "change": 33.61,
-        "change_pct": 2.44,
+        "price": 1424.07,
+        "change": 33.12,
+        "change_pct": 2.38,
         "url": "https://finance.yahoo.com/quote/LLY"
       },
       {
@@ -473,9 +473,9 @@
         "sector": "Health · Energy",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 359.25,
-        "change": 8.65,
-        "change_pct": 2.47,
+        "price": 362.16,
+        "change": -0.81,
+        "change_pct": -0.22,
         "url": "https://finance.yahoo.com/quote/UNH"
       },
       {
@@ -484,40 +484,40 @@
         "sector": "Health · Energy",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 163.06,
-        "change": 0.95,
-        "change_pct": 0.59,
+        "price": 162.3,
+        "change": 0.93,
+        "change_pct": 0.58,
         "url": "https://finance.yahoo.com/quote/XOM"
       }
     ],
     "summary": {
-      "advancers": 9,
-      "decliners": 10,
-      "unchanged": 1,
+      "advancers": 6,
+      "decliners": 14,
+      "unchanged": 0,
       "total": 20,
       "top_gainer": {
-        "symbol": "UNH",
-        "name": "UnitedHealth",
+        "symbol": "LLY",
+        "name": "Eli Lilly",
         "sector": "Health · Energy",
-        "size_tier": "sm",
-        "weight": 1.0,
-        "price": 359.25,
-        "change": 8.65,
-        "change_pct": 2.47,
-        "url": "https://finance.yahoo.com/quote/UNH"
+        "size_tier": "md",
+        "weight": 1.5,
+        "price": 1424.07,
+        "change": 33.12,
+        "change_pct": 2.38,
+        "url": "https://finance.yahoo.com/quote/LLY"
       },
       "top_loser": {
-        "symbol": "NVDA",
-        "name": "NVIDIA",
-        "sector": "Big Tech · AI",
-        "size_tier": "xl",
-        "weight": 4.0,
-        "price": 151.72,
-        "change": -4.7,
-        "change_pct": -3.0,
-        "url": "https://finance.yahoo.com/quote/NVDA"
+        "symbol": "AMD",
+        "name": "AMD",
+        "sector": "Semiconductors",
+        "size_tier": "md",
+        "weight": 1.5,
+        "price": 451.14,
+        "change": -39.29,
+        "change_pct": -8.01,
+        "url": "https://finance.yahoo.com/quote/AMD"
       },
-      "updated_at": "2026-12-04 09:00 KST"
+      "updated_at": "2026-12-06 09:00 KST"
     }
   },
   "kr": {
@@ -526,25 +526,25 @@
       {
         "name": "KOSPI",
         "symbol": "^KS11",
-        "price": 5633.85,
-        "change": 284.99,
-        "change_pct": 5.33,
+        "price": 5241.55,
+        "change": -276.72,
+        "change_pct": -5.01,
         "url": "https://finance.naver.com/sise/sise_index.naver?code=KS11"
       },
       {
         "name": "KOSDAQ",
         "symbol": "^KQ11",
-        "price": 752.71,
-        "change": 20.51,
-        "change_pct": 2.8,
+        "price": 711.39,
+        "change": -44.74,
+        "change_pct": -5.92,
         "url": "https://finance.naver.com/sise/sise_index.naver?code=KQ11"
       },
       {
         "name": "USD/KRW",
         "symbol": "KRW=X",
-        "price": 1315.18,
-        "change": -10.4,
-        "change_pct": -0.78,
+        "price": 1322.7,
+        "change": 6.31,
+        "change_pct": 0.48,
         "url": "https://finance.naver.com/marketindex/"
       }
     ],
@@ -557,9 +557,9 @@
           "sector": "반도체 · AI",
           "size_tier": "xl",
           "weight": 4.0,
-          "price": 207750.0,
-          "change": 6750.0,
-          "change_pct": 3.36,
+          "price": 188800.0,
+          "change": -12200.0,
+          "change_pct": -6.07,
           "url": "https://finance.naver.com/item/main.naver?code=005930"
         },
         {
@@ -569,9 +569,9 @@
           "sector": "반도체 · AI",
           "size_tier": "xl",
           "weight": 3.5,
-          "price": 1409000.0,
-          "change": 72000.0,
-          "change_pct": 5.39,
+          "price": 1253000.0,
+          "change": -84000.0,
+          "change_pct": -6.28,
           "url": "https://finance.naver.com/item/main.naver?code=000660"
         },
         {
@@ -581,9 +581,9 @@
           "sector": "반도체 · AI",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 186100.0,
-          "change": 2900.0,
-          "change_pct": 1.58,
+          "price": 169100.0,
+          "change": -14100.0,
+          "change_pct": -7.7,
           "url": "https://finance.naver.com/item/main.naver?code=042700"
         }
       ],
@@ -595,9 +595,9 @@
           "sector": "2차전지 · 소재",
           "size_tier": "lg",
           "weight": 2.2,
-          "price": 324500.0,
-          "change": -2000.0,
-          "change_pct": -0.61,
+          "price": 310500.0,
+          "change": -16000.0,
+          "change_pct": -4.9,
           "url": "https://finance.naver.com/item/main.naver?code=373220"
         },
         {
@@ -607,9 +607,9 @@
           "sector": "2차전지 · 소재",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 480500.0,
-          "change": 2000.0,
-          "change_pct": 0.42,
+          "price": 451000.0,
+          "change": -27500.0,
+          "change_pct": -5.75,
           "url": "https://finance.naver.com/item/main.naver?code=006400"
         },
         {
@@ -619,9 +619,9 @@
           "sector": "2차전지 · 소재",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 270000.0,
-          "change": 1000.0,
-          "change_pct": 0.37,
+          "price": 260500.0,
+          "change": -8500.0,
+          "change_pct": -3.16,
           "url": "https://finance.naver.com/item/main.naver?code=005490"
         },
         {
@@ -631,9 +631,9 @@
           "sector": "2차전지 · 소재",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 94900.0,
-          "change": -500.0,
-          "change_pct": -0.52,
+          "price": 89100.0,
+          "change": -6300.0,
+          "change_pct": -6.6,
           "url": "https://finance.naver.com/item/main.naver?code=247540"
         }
       ],
@@ -645,9 +645,9 @@
           "sector": "바이오 · 헬스",
           "size_tier": "lg",
           "weight": 2.2,
-          "price": 1299000.0,
-          "change": -9000.0,
-          "change_pct": -0.69,
+          "price": 1314000.0,
+          "change": 6000.0,
+          "change_pct": 0.46,
           "url": "https://finance.naver.com/item/main.naver?code=207940"
         },
         {
@@ -657,9 +657,9 @@
           "sector": "바이오 · 헬스",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 216500.0,
-          "change": -2500.0,
-          "change_pct": -1.14,
+          "price": 218000.0,
+          "change": -1000.0,
+          "change_pct": -0.46,
           "url": "https://finance.naver.com/item/main.naver?code=068270"
         },
         {
@@ -669,9 +669,9 @@
           "sector": "바이오 · 헬스",
           "size_tier": "sm",
           "weight": 1.2,
-          "price": 189300.0,
-          "change": -4300.0,
-          "change_pct": -2.22,
+          "price": 183000.0,
+          "change": -10600.0,
+          "change_pct": -5.48,
           "url": "https://finance.naver.com/item/main.naver?code=196170"
         }
       ],
@@ -683,9 +683,9 @@
           "sector": "자동차 · 모빌리티",
           "size_tier": "lg",
           "weight": 2.0,
-          "price": 284500.0,
-          "change": 4500.0,
-          "change_pct": 1.61,
+          "price": 269500.0,
+          "change": -10500.0,
+          "change_pct": -3.75,
           "url": "https://finance.naver.com/item/main.naver?code=005380"
         },
         {
@@ -695,9 +695,9 @@
           "sector": "자동차 · 모빌리티",
           "size_tier": "md",
           "weight": 1.4,
-          "price": 99900.0,
-          "change": 900.0,
-          "change_pct": 0.91,
+          "price": 97900.0,
+          "change": -1100.0,
+          "change_pct": -1.11,
           "url": "https://finance.naver.com/item/main.naver?code=000270"
         },
         {
@@ -707,9 +707,9 @@
           "sector": "자동차 · 모빌리티",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 359500.0,
-          "change": 4000.0,
-          "change_pct": 1.13,
+          "price": 343500.0,
+          "change": -12000.0,
+          "change_pct": -3.38,
           "url": "https://finance.naver.com/item/main.naver?code=012330"
         }
       ],
@@ -721,9 +721,9 @@
           "sector": "금융 · 밸류업",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 148300.0,
-          "change": -2200.0,
-          "change_pct": -1.46,
+          "price": 149300.0,
+          "change": -1200.0,
+          "change_pct": -0.8,
           "url": "https://finance.naver.com/item/main.naver?code=105560"
         },
         {
@@ -733,9 +733,9 @@
           "sector": "금융 · 밸류업",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 86800.0,
-          "change": -1100.0,
-          "change_pct": -1.25,
+          "price": 87200.0,
+          "change": -700.0,
+          "change_pct": -0.8,
           "url": "https://finance.naver.com/item/main.naver?code=055550"
         },
         {
@@ -745,9 +745,9 @@
           "sector": "금융 · 밸류업",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 123400.0,
-          "change": 1500.0,
-          "change_pct": 1.23,
+          "price": 124000.0,
+          "change": 2100.0,
+          "change_pct": 1.72,
           "url": "https://finance.naver.com/item/main.naver?code=086790"
         }
       ],
@@ -759,9 +759,9 @@
           "sector": "방산 · 조선 · IT",
           "size_tier": "md",
           "weight": 1.6,
-          "price": 749000.0,
-          "change": -2000.0,
-          "change_pct": -0.27,
+          "price": 721000.0,
+          "change": -30000.0,
+          "change_pct": -3.99,
           "url": "https://finance.naver.com/item/main.naver?code=012450"
         },
         {
@@ -771,9 +771,9 @@
           "sector": "방산 · 조선 · IT",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 265000.0,
-          "change": -7500.0,
-          "change_pct": -2.75,
+          "price": 253500.0,
+          "change": -19000.0,
+          "change_pct": -6.97,
           "url": "https://finance.naver.com/item/main.naver?code=329180"
         },
         {
@@ -783,9 +783,9 @@
           "sector": "방산 · 조선 · IT",
           "size_tier": "md",
           "weight": 1.4,
-          "price": 168250.0,
-          "change": -1350.0,
-          "change_pct": -0.8,
+          "price": 162200.0,
+          "change": -7400.0,
+          "change_pct": -4.36,
           "url": "https://finance.naver.com/item/main.naver?code=035420"
         },
         {
@@ -795,9 +795,9 @@
           "sector": "방산 · 조선 · IT",
           "size_tier": "sm",
           "weight": 0.8,
-          "price": 31150.0,
-          "change": -600.0,
-          "change_pct": -1.89,
+          "price": 30450.0,
+          "change": -1300.0,
+          "change_pct": -4.09,
           "url": "https://finance.naver.com/item/main.naver?code=035720"
         }
       ]
@@ -810,9 +810,9 @@
         "sector": "반도체 · AI",
         "size_tier": "xl",
         "weight": 4.0,
-        "price": 207750.0,
-        "change": 6750.0,
-        "change_pct": 3.36,
+        "price": 188800.0,
+        "change": -12200.0,
+        "change_pct": -6.07,
         "url": "https://finance.naver.com/item/main.naver?code=005930"
       },
       {
@@ -822,9 +822,9 @@
         "sector": "반도체 · AI",
         "size_tier": "xl",
         "weight": 3.5,
-        "price": 1409000.0,
-        "change": 72000.0,
-        "change_pct": 5.39,
+        "price": 1253000.0,
+        "change": -84000.0,
+        "change_pct": -6.28,
         "url": "https://finance.naver.com/item/main.naver?code=000660"
       },
       {
@@ -834,9 +834,9 @@
         "sector": "반도체 · AI",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 186100.0,
-        "change": 2900.0,
-        "change_pct": 1.58,
+        "price": 169100.0,
+        "change": -14100.0,
+        "change_pct": -7.7,
         "url": "https://finance.naver.com/item/main.naver?code=042700"
       },
       {
@@ -846,9 +846,9 @@
         "sector": "2차전지 · 소재",
         "size_tier": "lg",
         "weight": 2.2,
-        "price": 324500.0,
-        "change": -2000.0,
-        "change_pct": -0.61,
+        "price": 310500.0,
+        "change": -16000.0,
+        "change_pct": -4.9,
         "url": "https://finance.naver.com/item/main.naver?code=373220"
       },
       {
@@ -858,9 +858,9 @@
         "sector": "2차전지 · 소재",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 480500.0,
-        "change": 2000.0,
-        "change_pct": 0.42,
+        "price": 451000.0,
+        "change": -27500.0,
+        "change_pct": -5.75,
         "url": "https://finance.naver.com/item/main.naver?code=006400"
       },
       {
@@ -870,9 +870,9 @@
         "sector": "2차전지 · 소재",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 270000.0,
-        "change": 1000.0,
-        "change_pct": 0.37,
+        "price": 260500.0,
+        "change": -8500.0,
+        "change_pct": -3.16,
         "url": "https://finance.naver.com/item/main.naver?code=005490"
       },
       {
@@ -882,9 +882,9 @@
         "sector": "2차전지 · 소재",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 94900.0,
-        "change": -500.0,
-        "change_pct": -0.52,
+        "price": 89100.0,
+        "change": -6300.0,
+        "change_pct": -6.6,
         "url": "https://finance.naver.com/item/main.naver?code=247540"
       },
       {
@@ -894,9 +894,9 @@
         "sector": "바이오 · 헬스",
         "size_tier": "lg",
         "weight": 2.2,
-        "price": 1299000.0,
-        "change": -9000.0,
-        "change_pct": -0.69,
+        "price": 1314000.0,
+        "change": 6000.0,
+        "change_pct": 0.46,
         "url": "https://finance.naver.com/item/main.naver?code=207940"
       },
       {
@@ -906,9 +906,9 @@
         "sector": "바이오 · 헬스",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 216500.0,
-        "change": -2500.0,
-        "change_pct": -1.14,
+        "price": 218000.0,
+        "change": -1000.0,
+        "change_pct": -0.46,
         "url": "https://finance.naver.com/item/main.naver?code=068270"
       },
       {
@@ -918,9 +918,9 @@
         "sector": "바이오 · 헬스",
         "size_tier": "sm",
         "weight": 1.2,
-        "price": 189300.0,
-        "change": -4300.0,
-        "change_pct": -2.22,
+        "price": 183000.0,
+        "change": -10600.0,
+        "change_pct": -5.48,
         "url": "https://finance.naver.com/item/main.naver?code=196170"
       },
       {
@@ -930,9 +930,9 @@
         "sector": "자동차 · 모빌리티",
         "size_tier": "lg",
         "weight": 2.0,
-        "price": 284500.0,
-        "change": 4500.0,
-        "change_pct": 1.61,
+        "price": 269500.0,
+        "change": -10500.0,
+        "change_pct": -3.75,
         "url": "https://finance.naver.com/item/main.naver?code=005380"
       },
       {
@@ -942,9 +942,9 @@
         "sector": "자동차 · 모빌리티",
         "size_tier": "md",
         "weight": 1.4,
-        "price": 99900.0,
-        "change": 900.0,
-        "change_pct": 0.91,
+        "price": 97900.0,
+        "change": -1100.0,
+        "change_pct": -1.11,
         "url": "https://finance.naver.com/item/main.naver?code=000270"
       },
       {
@@ -954,9 +954,9 @@
         "sector": "자동차 · 모빌리티",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 359500.0,
-        "change": 4000.0,
-        "change_pct": 1.13,
+        "price": 343500.0,
+        "change": -12000.0,
+        "change_pct": -3.38,
         "url": "https://finance.naver.com/item/main.naver?code=012330"
       },
       {
@@ -966,9 +966,9 @@
         "sector": "금융 · 밸류업",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 148300.0,
-        "change": -2200.0,
-        "change_pct": -1.46,
+        "price": 149300.0,
+        "change": -1200.0,
+        "change_pct": -0.8,
         "url": "https://finance.naver.com/item/main.naver?code=105560"
       },
       {
@@ -978,9 +978,9 @@
         "sector": "금융 · 밸류업",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 86800.0,
-        "change": -1100.0,
-        "change_pct": -1.25,
+        "price": 87200.0,
+        "change": -700.0,
+        "change_pct": -0.8,
         "url": "https://finance.naver.com/item/main.naver?code=055550"
       },
       {
@@ -990,9 +990,9 @@
         "sector": "금융 · 밸류업",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 123400.0,
-        "change": 1500.0,
-        "change_pct": 1.23,
+        "price": 124000.0,
+        "change": 2100.0,
+        "change_pct": 1.72,
         "url": "https://finance.naver.com/item/main.naver?code=086790"
       },
       {
@@ -1002,9 +1002,9 @@
         "sector": "방산 · 조선 · IT",
         "size_tier": "md",
         "weight": 1.6,
-        "price": 749000.0,
-        "change": -2000.0,
-        "change_pct": -0.27,
+        "price": 721000.0,
+        "change": -30000.0,
+        "change_pct": -3.99,
         "url": "https://finance.naver.com/item/main.naver?code=012450"
       },
       {
@@ -1014,9 +1014,9 @@
         "sector": "방산 · 조선 · IT",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 265000.0,
-        "change": -7500.0,
-        "change_pct": -2.75,
+        "price": 253500.0,
+        "change": -19000.0,
+        "change_pct": -6.97,
         "url": "https://finance.naver.com/item/main.naver?code=329180"
       },
       {
@@ -1026,9 +1026,9 @@
         "sector": "방산 · 조선 · IT",
         "size_tier": "md",
         "weight": 1.4,
-        "price": 168250.0,
-        "change": -1350.0,
-        "change_pct": -0.8,
+        "price": 162200.0,
+        "change": -7400.0,
+        "change_pct": -4.36,
         "url": "https://finance.naver.com/item/main.naver?code=035420"
       },
       {
@@ -1038,42 +1038,42 @@
         "sector": "방산 · 조선 · IT",
         "size_tier": "sm",
         "weight": 0.8,
-        "price": 31150.0,
-        "change": -600.0,
-        "change_pct": -1.89,
+        "price": 30450.0,
+        "change": -1300.0,
+        "change_pct": -4.09,
         "url": "https://finance.naver.com/item/main.naver?code=035720"
       }
     ],
     "summary": {
-      "advancers": 9,
-      "decliners": 11,
+      "advancers": 2,
+      "decliners": 18,
       "unchanged": 0,
       "total": 20,
       "top_gainer": {
-        "symbol": "000660.KS",
-        "code": "000660",
-        "name": "SK하이닉스",
-        "sector": "반도체 · AI",
-        "size_tier": "xl",
-        "weight": 3.5,
-        "price": 1409000.0,
-        "change": 72000.0,
-        "change_pct": 5.39,
-        "url": "https://finance.naver.com/item/main.naver?code=000660"
-      },
-      "top_loser": {
-        "symbol": "329180.KS",
-        "code": "329180",
-        "name": "HD현대중공업",
-        "sector": "방산 · 조선 · IT",
+        "symbol": "086790.KS",
+        "code": "086790",
+        "name": "하나금융지주",
+        "sector": "금융 · 밸류업",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 265000.0,
-        "change": -7500.0,
-        "change_pct": -2.75,
-        "url": "https://finance.naver.com/item/main.naver?code=329180"
+        "price": 124000.0,
+        "change": 2100.0,
+        "change_pct": 1.72,
+        "url": "https://finance.naver.com/item/main.naver?code=086790"
       },
-      "updated_at": "2026-12-04 09:00 KST"
+      "top_loser": {
+        "symbol": "042700.KS",
+        "code": "042700",
+        "name": "한미반도체",
+        "sector": "반도체 · AI",
+        "size_tier": "sm",
+        "weight": 1.0,
+        "price": 169100.0,
+        "change": -14100.0,
+        "change_pct": -7.7,
+        "url": "https://finance.naver.com/item/main.naver?code=042700"
+      },
+      "updated_at": "2026-12-06 09:00 KST"
     }
   }
 }
