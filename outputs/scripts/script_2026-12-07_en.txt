@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing, December 7, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.Samjong KPMG is drawing great attention from the global tech industry as it is announced that it will present five major trends for CES 2027, including physical AI, AI home, and mobility.
+In addition, as for the next-generation model and infrastructure trends, KOSPI is off to a strong start after overcoming the shock of Open AI, and the rebound before the FOMC continues, with the competition for leadership in the ecosystem becoming more heated.
+In addition, in the semiconductor and cloud supply chain, analysis related to the selection of excellent papers recommended by JCM has been raised, attracting the attention of market participants.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+The main paper published today is LiteCa: Research on memory-efficient function caching for diffusion acceleration, which is highly regarded in terms of inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Enhans pointed out the changes that technological innovation will bring, highlighting that ChatGPT is just the beginning and that the era of LAM and AI agents is coming beyond LLM.
+Additionally, the Two Minute Papers channel focused on Claude's new discovery being different from what you think, and delivered key implications for practitioners and developers to pay attention to.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are Unsloth & QLoRA - an ultra-lightweight LLM finetuning framework that is 2x faster.It is a lightweight tool that accelerates fine tuning speed by 2x compared to Hugging Face and reduces memory usage by up to 80% by applying a mathematically accurate, manually derived custom backpropagation GPU kernel.
+Also noteworthy are the key techniques: LangGraph & Swarm - state graph-based multi-agent control.A state machine-based agent framework that goes beyond the limitations of one-way DAG pipelines and provides complete control over circulation, branching, human-in-the-loop, and distributed checkpointing.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.KOSPI got off to a strong start after overcoming the shock of Open AI, and investors' attention was focused on the news of a rebound before the FOMC.
+Next, looking at foreign exchange and macro indicators, the KOSPI hit 5340 points, a return of the increase, and a retreat from the flat range due to foreign selling were detected, which is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, in the overall industry and stock market, the KOSPI, which had fallen sharply, has begun to rebound, and there has been a diagnosis of net selling by foreigners in the range of 170 billion won, and differentiation by sector continues.
+
+In the field of international security and defense, the US CIA Director Putin received a more optimistic report on the war situation than the reality, and the news of an estimate of 700,000 Russian military deaths emerged as a major topic.
+In addition, on the global defense industry and diplomatic cooperation stage, a trend of preparing hybrid attacks targeting Zelenskyy Putin and the British financial system has been confirmed, and geopolitical risk management is being emphasized.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a deep breath and repeat this sentence in your mind.
+My mind is calm and my life is full of positive energy.
+I hope today is a meaningful day where you can fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.

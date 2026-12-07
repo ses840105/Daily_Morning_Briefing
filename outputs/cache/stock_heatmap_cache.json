@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06 09:00 KST",
+  "timestamp": "2026-12-07 09:00 KST",
   "us": {
     "market_name": "미국 S&P 500 · NASDAQ 빅테크 히트맵",
     "indices": [
@@ -517,7 +517,7 @@
         "change_pct": -8.01,
         "url": "https://finance.yahoo.com/quote/AMD"
       },
-      "updated_at": "2026-12-06 09:00 KST"
+      "updated_at": "2026-12-07 09:00 KST"
     }
   },
   "kr": {
@@ -526,25 +526,25 @@
       {
         "name": "KOSPI",
         "symbol": "^KS11",
-        "price": 5241.55,
-        "change": -276.72,
-        "change_pct": -5.01,
+        "price": 5215.99,
+        "change": -25.56,
+        "change_pct": -0.49,
         "url": "https://finance.naver.com/sise/sise_index.naver?code=KS11"
       },
       {
         "name": "KOSDAQ",
         "symbol": "^KQ11",
-        "price": 711.39,
-        "change": -44.74,
-        "change_pct": -5.92,
+        "price": 710.34,
+        "change": -1.05,
+        "change_pct": -0.15,
         "url": "https://finance.naver.com/sise/sise_index.naver?code=KQ11"
       },
       {
         "name": "USD/KRW",
         "symbol": "KRW=X",
-        "price": 1322.7,
-        "change": 6.31,
-        "change_pct": 0.48,
+        "price": 1316.27,
+        "change": -0.12,
+        "change_pct": -0.01,
         "url": "https://finance.naver.com/marketindex/"
       }
     ],
@@ -557,9 +557,9 @@
           "sector": "반도체 · AI",
           "size_tier": "xl",
           "weight": 4.0,
-          "price": 188800.0,
-          "change": -12200.0,
-          "change_pct": -6.07,
+          "price": 187700.0,
+          "change": -1100.0,
+          "change_pct": -0.58,
           "url": "https://finance.naver.com/item/main.naver?code=005930"
         },
         {
@@ -569,9 +569,9 @@
           "sector": "반도체 · AI",
           "size_tier": "xl",
           "weight": 3.5,
-          "price": 1253000.0,
-          "change": -84000.0,
-          "change_pct": -6.28,
+          "price": 1230000.0,
+          "change": -23000.0,
+          "change_pct": -1.84,
           "url": "https://finance.naver.com/item/main.naver?code=000660"
         },
         {
@@ -581,9 +581,9 @@
           "sector": "반도체 · AI",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 169100.0,
-          "change": -14100.0,
-          "change_pct": -7.7,
+          "price": 167200.0,
+          "change": -1900.0,
+          "change_pct": -1.12,
           "url": "https://finance.naver.com/item/main.naver?code=042700"
         }
       ],
@@ -595,9 +595,9 @@
           "sector": "2차전지 · 소재",
           "size_tier": "lg",
           "weight": 2.2,
-          "price": 310500.0,
-          "change": -16000.0,
-          "change_pct": -4.9,
+          "price": 307000.0,
+          "change": -3500.0,
+          "change_pct": -1.13,
           "url": "https://finance.naver.com/item/main.naver?code=373220"
         },
         {
@@ -607,9 +607,9 @@
           "sector": "2차전지 · 소재",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 451000.0,
-          "change": -27500.0,
-          "change_pct": -5.75,
+          "price": 442000.0,
+          "change": -9000.0,
+          "change_pct": -2.0,
           "url": "https://finance.naver.com/item/main.naver?code=006400"
         },
         {
@@ -619,9 +619,9 @@
           "sector": "2차전지 · 소재",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 260500.0,
-          "change": -8500.0,
-          "change_pct": -3.16,
+          "price": 267000.0,
+          "change": 6500.0,
+          "change_pct": 2.5,
           "url": "https://finance.naver.com/item/main.naver?code=005490"
         },
         {
@@ -631,9 +631,9 @@
           "sector": "2차전지 · 소재",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 89100.0,
-          "change": -6300.0,
-          "change_pct": -6.6,
+          "price": 88200.0,
+          "change": -900.0,
+          "change_pct": -1.01,
           "url": "https://finance.naver.com/item/main.naver?code=247540"
         }
       ],
@@ -645,9 +645,9 @@
           "sector": "바이오 · 헬스",
           "size_tier": "lg",
           "weight": 2.2,
-          "price": 1314000.0,
-          "change": 6000.0,
-          "change_pct": 0.46,
+          "price": 1327000.0,
+          "change": 13000.0,
+          "change_pct": 0.99,
           "url": "https://finance.naver.com/item/main.naver?code=207940"
         },
         {
@@ -657,9 +657,9 @@
           "sector": "바이오 · 헬스",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 218000.0,
-          "change": -1000.0,
-          "change_pct": -0.46,
+          "price": 219500.0,
+          "change": 1500.0,
+          "change_pct": 0.69,
           "url": "https://finance.naver.com/item/main.naver?code=068270"
         },
         {
@@ -669,9 +669,9 @@
           "sector": "바이오 · 헬스",
           "size_tier": "sm",
           "weight": 1.2,
-          "price": 183000.0,
-          "change": -10600.0,
-          "change_pct": -5.48,
+          "price": 181200.0,
+          "change": -1800.0,
+          "change_pct": -0.98,
           "url": "https://finance.naver.com/item/main.naver?code=196170"
         }
       ],
@@ -683,9 +683,9 @@
           "sector": "자동차 · 모빌리티",
           "size_tier": "lg",
           "weight": 2.0,
-          "price": 269500.0,
-          "change": -10500.0,
-          "change_pct": -3.75,
+          "price": 266000.0,
+          "change": -3500.0,
+          "change_pct": -1.3,
           "url": "https://finance.naver.com/item/main.naver?code=005380"
         },
         {
@@ -695,9 +695,9 @@
           "sector": "자동차 · 모빌리티",
           "size_tier": "md",
           "weight": 1.4,
-          "price": 97900.0,
-          "change": -1100.0,
-          "change_pct": -1.11,
+          "price": 99400.0,
+          "change": 1500.0,
+          "change_pct": 1.53,
           "url": "https://finance.naver.com/item/main.naver?code=000270"
         },
         {
@@ -707,9 +707,9 @@
           "sector": "자동차 · 모빌리티",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 343500.0,
-          "change": -12000.0,
-          "change_pct": -3.38,
+          "price": 338000.0,
+          "change": -5500.0,
+          "change_pct": -1.6,
           "url": "https://finance.naver.com/item/main.naver?code=012330"
         }
       ],
@@ -721,9 +721,9 @@
           "sector": "금융 · 밸류업",
           "size_tier": "md",
           "weight": 1.5,
-          "price": 149300.0,
-          "change": -1200.0,
-          "change_pct": -0.8,
+          "price": 148900.0,
+          "change": -400.0,
+          "change_pct": -0.27,
           "url": "https://finance.naver.com/item/main.naver?code=105560"
         },
         {
@@ -733,9 +733,9 @@
           "sector": "금융 · 밸류업",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 87200.0,
-          "change": -700.0,
-          "change_pct": -0.8,
+          "price": 87900.0,
+          "change": 700.0,
+          "change_pct": 0.8,
           "url": "https://finance.naver.com/item/main.naver?code=055550"
         },
         {
@@ -745,9 +745,9 @@
           "sector": "금융 · 밸류업",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 124000.0,
-          "change": 2100.0,
-          "change_pct": 1.72,
+          "price": 122800.0,
+          "change": -1200.0,
+          "change_pct": -0.97,
           "url": "https://finance.naver.com/item/main.naver?code=086790"
         }
       ],
@@ -759,9 +759,9 @@
           "sector": "방산 · 조선 · IT",
           "size_tier": "md",
           "weight": 1.6,
-          "price": 721000.0,
-          "change": -30000.0,
-          "change_pct": -3.99,
+          "price": 705000.0,
+          "change": -16000.0,
+          "change_pct": -2.22,
           "url": "https://finance.naver.com/item/main.naver?code=012450"
         },
         {
@@ -771,9 +771,9 @@
           "sector": "방산 · 조선 · IT",
           "size_tier": "sm",
           "weight": 1.0,
-          "price": 253500.0,
-          "change": -19000.0,
-          "change_pct": -6.97,
+          "price": 247000.0,
+          "change": -6500.0,
+          "change_pct": -2.56,
           "url": "https://finance.naver.com/item/main.naver?code=329180"
         },
         {
@@ -783,9 +783,9 @@
           "sector": "방산 · 조선 · IT",
           "size_tier": "md",
           "weight": 1.4,
-          "price": 162200.0,
-          "change": -7400.0,
-          "change_pct": -4.36,
+          "price": 162400.0,
+          "change": 200.0,
+          "change_pct": 0.12,
           "url": "https://finance.naver.com/item/main.naver?code=035420"
         },
         {
@@ -795,9 +795,9 @@
           "sector": "방산 · 조선 · IT",
           "size_tier": "sm",
           "weight": 0.8,
-          "price": 30450.0,
-          "change": -1300.0,
-          "change_pct": -4.09,
+          "price": 31250.0,
+          "change": 800.0,
+          "change_pct": 2.63,
           "url": "https://finance.naver.com/item/main.naver?code=035720"
         }
       ]
@@ -810,9 +810,9 @@
         "sector": "반도체 · AI",
         "size_tier": "xl",
         "weight": 4.0,
-        "price": 188800.0,
-        "change": -12200.0,
-        "change_pct": -6.07,
+        "price": 187700.0,
+        "change": -1100.0,
+        "change_pct": -0.58,
         "url": "https://finance.naver.com/item/main.naver?code=005930"
       },
       {
@@ -822,9 +822,9 @@
         "sector": "반도체 · AI",
         "size_tier": "xl",
         "weight": 3.5,
-        "price": 1253000.0,
-        "change": -84000.0,
-        "change_pct": -6.28,
+        "price": 1230000.0,
+        "change": -23000.0,
+        "change_pct": -1.84,
         "url": "https://finance.naver.com/item/main.naver?code=000660"
       },
       {
@@ -834,9 +834,9 @@
         "sector": "반도체 · AI",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 169100.0,
-        "change": -14100.0,
-        "change_pct": -7.7,
+        "price": 167200.0,
+        "change": -1900.0,
+        "change_pct": -1.12,
         "url": "https://finance.naver.com/item/main.naver?code=042700"
       },
       {
@@ -846,9 +846,9 @@
         "sector": "2차전지 · 소재",
         "size_tier": "lg",
         "weight": 2.2,
-        "price": 310500.0,
-        "change": -16000.0,
-        "change_pct": -4.9,
+        "price": 307000.0,
+        "change": -3500.0,
+        "change_pct": -1.13,
         "url": "https://finance.naver.com/item/main.naver?code=373220"
       },
       {
@@ -858,9 +858,9 @@
         "sector": "2차전지 · 소재",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 451000.0,
-        "change": -27500.0,
-        "change_pct": -5.75,
+        "price": 442000.0,
+        "change": -9000.0,
+        "change_pct": -2.0,
         "url": "https://finance.naver.com/item/main.naver?code=006400"
       },
       {
@@ -870,9 +870,9 @@
         "sector": "2차전지 · 소재",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 260500.0,
-        "change": -8500.0,
-        "change_pct": -3.16,
+        "price": 267000.0,
+        "change": 6500.0,
+        "change_pct": 2.5,
         "url": "https://finance.naver.com/item/main.naver?code=005490"
       },
       {
@@ -882,9 +882,9 @@
         "sector": "2차전지 · 소재",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 89100.0,
-        "change": -6300.0,
-        "change_pct": -6.6,
+        "price": 88200.0,
+        "change": -900.0,
+        "change_pct": -1.01,
         "url": "https://finance.naver.com/item/main.naver?code=247540"
       },
       {
@@ -894,9 +894,9 @@
         "sector": "바이오 · 헬스",
         "size_tier": "lg",
         "weight": 2.2,
-        "price": 1314000.0,
-        "change": 6000.0,
-        "change_pct": 0.46,
+        "price": 1327000.0,
+        "change": 13000.0,
+        "change_pct": 0.99,
         "url": "https://finance.naver.com/item/main.naver?code=207940"
       },
       {
@@ -906,9 +906,9 @@
         "sector": "바이오 · 헬스",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 218000.0,
-        "change": -1000.0,
-        "change_pct": -0.46,
+        "price": 219500.0,
+        "change": 1500.0,
+        "change_pct": 0.69,
         "url": "https://finance.naver.com/item/main.naver?code=068270"
       },
       {
@@ -918,9 +918,9 @@
         "sector": "바이오 · 헬스",
         "size_tier": "sm",
         "weight": 1.2,
-        "price": 183000.0,
-        "change": -10600.0,
-        "change_pct": -5.48,
+        "price": 181200.0,
+        "change": -1800.0,
+        "change_pct": -0.98,
         "url": "https://finance.naver.com/item/main.naver?code=196170"
       },
       {
@@ -930,9 +930,9 @@
         "sector": "자동차 · 모빌리티",
         "size_tier": "lg",
         "weight": 2.0,
-        "price": 269500.0,
-        "change": -10500.0,
-        "change_pct": -3.75,
+        "price": 266000.0,
+        "change": -3500.0,
+        "change_pct": -1.3,
         "url": "https://finance.naver.com/item/main.naver?code=005380"
       },
       {
@@ -942,9 +942,9 @@
         "sector": "자동차 · 모빌리티",
         "size_tier": "md",
         "weight": 1.4,
-        "price": 97900.0,
-        "change": -1100.0,
-        "change_pct": -1.11,
+        "price": 99400.0,
+        "change": 1500.0,
+        "change_pct": 1.53,
         "url": "https://finance.naver.com/item/main.naver?code=000270"
       },
       {
@@ -954,9 +954,9 @@
         "sector": "자동차 · 모빌리티",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 343500.0,
-        "change": -12000.0,
-        "change_pct": -3.38,
+        "price": 338000.0,
+        "change": -5500.0,
+        "change_pct": -1.6,
         "url": "https://finance.naver.com/item/main.naver?code=012330"
       },
       {
@@ -966,9 +966,9 @@
         "sector": "금융 · 밸류업",
         "size_tier": "md",
         "weight": 1.5,
-        "price": 149300.0,
-        "change": -1200.0,
-        "change_pct": -0.8,
+        "price": 148900.0,
+        "change": -400.0,
+        "change_pct": -0.27,
         "url": "https://finance.naver.com/item/main.naver?code=105560"
       },
       {
@@ -978,9 +978,9 @@
         "sector": "금융 · 밸류업",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 87200.0,
-        "change": -700.0,
-        "change_pct": -0.8,
+        "price": 87900.0,
+        "change": 700.0,
+        "change_pct": 0.8,
         "url": "https://finance.naver.com/item/main.naver?code=055550"
       },
       {
@@ -990,9 +990,9 @@
         "sector": "금융 · 밸류업",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 124000.0,
-        "change": 2100.0,
-        "change_pct": 1.72,
+        "price": 122800.0,
+        "change": -1200.0,
+        "change_pct": -0.97,
         "url": "https://finance.naver.com/item/main.naver?code=086790"
       },
       {
@@ -1002,9 +1002,9 @@
         "sector": "방산 · 조선 · IT",
         "size_tier": "md",
         "weight": 1.6,
-        "price": 721000.0,
-        "change": -30000.0,
-        "change_pct": -3.99,
+        "price": 705000.0,
+        "change": -16000.0,
+        "change_pct": -2.22,
         "url": "https://finance.naver.com/item/main.naver?code=012450"
       },
       {
@@ -1014,9 +1014,9 @@
         "sector": "방산 · 조선 · IT",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 253500.0,
-        "change": -19000.0,
-        "change_pct": -6.97,
+        "price": 247000.0,
+        "change": -6500.0,
+        "change_pct": -2.56,
         "url": "https://finance.naver.com/item/main.naver?code=329180"
       },
       {
@@ -1026,9 +1026,9 @@
         "sector": "방산 · 조선 · IT",
         "size_tier": "md",
         "weight": 1.4,
-        "price": 162200.0,
-        "change": -7400.0,
-        "change_pct": -4.36,
+        "price": 162400.0,
+        "change": 200.0,
+        "change_pct": 0.12,
         "url": "https://finance.naver.com/item/main.naver?code=035420"
       },
       {
@@ -1038,42 +1038,42 @@
         "sector": "방산 · 조선 · IT",
         "size_tier": "sm",
         "weight": 0.8,
-        "price": 30450.0,
-        "change": -1300.0,
-        "change_pct": -4.09,
+        "price": 31250.0,
+        "change": 800.0,
+        "change_pct": 2.63,
         "url": "https://finance.naver.com/item/main.naver?code=035720"
       }
     ],
     "summary": {
-      "advancers": 2,
-      "decliners": 18,
+      "advancers": 7,
+      "decliners": 13,
       "unchanged": 0,
       "total": 20,
       "top_gainer": {
-        "symbol": "086790.KS",
-        "code": "086790",
-        "name": "하나금융지주",
-        "sector": "금융 · 밸류업",
+        "symbol": "035720.KS",
+        "code": "035720",
+        "name": "카카오",
+        "sector": "방산 · 조선 · IT",
         "size_tier": "sm",
-        "weight": 1.0,
-        "price": 124000.0,
-        "change": 2100.0,
-        "change_pct": 1.72,
-        "url": "https://finance.naver.com/item/main.naver?code=086790"
+        "weight": 0.8,
+        "price": 31250.0,
+        "change": 800.0,
+        "change_pct": 2.63,
+        "url": "https://finance.naver.com/item/main.naver?code=035720"
       },
       "top_loser": {
-        "symbol": "042700.KS",
-        "code": "042700",
-        "name": "한미반도체",
-        "sector": "반도체 · AI",
+        "symbol": "329180.KS",
+        "code": "329180",
+        "name": "HD현대중공업",
+        "sector": "방산 · 조선 · IT",
         "size_tier": "sm",
         "weight": 1.0,
-        "price": 169100.0,
-        "change": -14100.0,
-        "change_pct": -7.7,
-        "url": "https://finance.naver.com/item/main.naver?code=042700"
+        "price": 247000.0,
+        "change": -6500.0,
+        "change_pct": -2.56,
+        "url": "https://finance.naver.com/item/main.naver?code=329180"
       },
-      "updated_at": "2026-12-06 09:00 KST"
+      "updated_at": "2026-12-07 09:00 KST"
     }
   }
 }
