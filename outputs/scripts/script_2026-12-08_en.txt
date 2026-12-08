@@ -1,0 +1,37 @@
+hello.This is the daily morning intelligence briefing, December 8, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.Open AI, NVIDIA, MS, Notion are attracting great attention from the global tech industry as news spreads that they are promoting AI agent data interconnection standards and reducing platform dependency.
+In addition, as next-generation models and infrastructure trends, the planning ❙ AI agent era and future strategy trends of Korean churches continue, and the competition for leadership in the ecosystem appears to be intensifying.
+In addition, in the semiconductor and cloud supply chain, even if AI assistants are replaced, the work remains the same, and analysis related to NVIDIA, Open AI, and MS joining hands is raising the attention of market participants.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+Major papers published today include StereoViT: Stereo Vision Converter Research for Robust Robot Manipulation, which is highly regarded in terms of inference efficiency and advancement of autonomous agents.
+
+Next, let’s look at popular tech videos on YouTube.
+First, AI Explained focuses on the NSA getting involved as the U.S. government understands the seriousness of AI, and points out the changes that technological innovation will bring.
+The Fireship channel also highlighted PHP's greatest defender rebuilding his life's work in Rust, and provided key takeaways for practitioners and developers to keep an eye on.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are SGLang & RadixAttention - KV Cache Hierarchy Tree Reuse Inference Engine.It is an ultra-fast complex inference serving system that automatically caches common prefixes such as prompt templates, few-shot examples, and system prompts into a radix tree and responds immediately without recalculation.
+Also noteworthy are the key techniques: DSPy - declarative programming and automatic optimization instead of prompted engineering.A paradigm that moves away from writing weak natural language prompts, assembling AI pipelines with Python signatures and modules, and having the compiler automatically optimize examples and prompts.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.Following Kia and Hyundai Motors, investors' attention was drawn to the news of the all-out lobbying effort in Washington, vehicle security, and Trump's tariffs.
+Looking at foreign exchange and macro indicators, a weak start to the KOSPI and KOSDAQ and a downward trend in semiconductor stocks are detected, which are expected to act as major variables in asset prices and liquidity in the future.
+In addition, across industries and the stock market, there is a diagnosis that the KOSPI started to decline by 2% due to the sharp drop in semiconductors in the New York Stock Exchange, and differentiation by sector continues.
+
+In the field of international security and defense, the news of the holding of a performance sharing meeting for defense advanced certification pilot projects in the fields of Gapumwon, space, AI, and semiconductors was highlighted as a major agenda.
+In addition, on the global defense industry and diplomatic cooperation stage, geopolitical risk management is being emphasized, with the U.S. Secretary of Defense confirming a trend of halting all support to Ukraine in the event of a federal government shutdown.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+I am the creator of my life, and I will make every day a masterpiece.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
