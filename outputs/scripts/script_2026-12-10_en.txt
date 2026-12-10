@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing, December 10, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.Meta, personal AI agent Muse, is being launched in Korea and competition in the domestic market is in full swing, drawing great attention from the global tech industry.
+In addition, as a next-generation model and infrastructure trend, KT continues to use the Amul Complex telephone office as an AI neural network, and the competition for leadership in the ecosystem appears to be heating up even more.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on G Market, the first domestic partner of meta AI agent Muse, and analysis of expansion of shopping convenience.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+Key papers published today include Twin-in-the-Loop: Digital twin research as a persistent shared state for multi-agent video world models, which is highly regarded in terms of inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Fireship focused on Anthropological Mathematicians Hiding Their Work in OpenAI and pointed out the changes that technological innovation will bring.
+Additionally, the Two Minute Papers channel focused on This Free AI Makes AI Subscriptions Look Ridiculous, providing key takeaways for practitioners and developers to keep an eye on.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are Unsloth & QLoRA - an ultra-lightweight LLM finetuning framework that is 2x faster.It is a lightweight tool that accelerates fine tuning speed by 2x compared to Hugging Face and reduces memory usage by up to 80% by applying a mathematically accurate, manually derived custom backpropagation GPU kernel.
+Also noteworthy are the key techniques: LangGraph & Swarm - state graph-based multi-agent control.A state machine-based agent framework that goes beyond the limitations of one-way DAG pipelines and provides complete control over circulation, branching, human-in-the-loop, and distributed checkpointing.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.KOSPI began to rebound to the 5,400 level, and investors' attention was focused as news of the KOSDAQ's rise was also reported.
+Looking at foreign exchange and macro indicators, the Federal Reserve is predicting a 0.25% point increase in the base interest rate and an additional increase next year, which is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, across industries and stock markets, differentiation by sector continues, with the Korea Customs Service pushing for a major transformation of AI-based customs administration, AI investigators diagnosing the risk of tax evasion, and the introduction of AI customs clearance assistants.
+
+In the field of international security and defense, news of Naver Cloud and its proposed defense AI infrastructure ranging from data centers to military sites emerged as a major agenda.
+In addition, on the global defense industry and diplomatic cooperation stage, geopolitical risk management is being emphasized as trends in Gumi, a key K-defense industry hub city, and local defense companies pioneering global market channels are confirmed.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+I am getting better and better in every way every day.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
