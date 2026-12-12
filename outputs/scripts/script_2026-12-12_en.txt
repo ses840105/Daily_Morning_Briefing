@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing, December 12, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.The news of OpenAI, GPT-6.3 Astra being released, and ranking first in coding and professional performance evaluations is drawing great attention from the global tech industry.
+In addition, as for next-generation models and infrastructure trends, the trend of DJing and dancing being done by robots and Chinese humanoid robot synchronized dance continues, and the competition for leadership in the ecosystem appears to be heating up even more.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on the analysis of the meta AI agent Muse, which had 270,000 users on the first day of its domestic launch.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+As a major paper published today, MI-MMSearch: A multi-image vision-centric benchmark study for multi-modal agent search has been released and is receiving high praise in terms of inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Fireship highlighted the changes that technological innovation will bring, focusing on “The company that kept your secrets has now lost its secrets.”
+In addition, the Eunhane Technology Research Center channel focused on the difference between AI agents and agentic AI, and that one question is enough to distinguish them, and delivered key implications for working-level staff and developers to pay attention to.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tool to note is Speculative Decoding - a lossless 3x inference acceleration technique.A small draft model speculatively generates multiple tokens at lightning speed, and the main target model verifies them in parallel in just one forward operation, reducing decoding speed by 2 to 3 times without losing accuracy.
+Also worth noting are the key techniques: DPO & SimPO - Direct Preference Sorting without Compensation Model.This is an alignment technique that directly learns the human preference dataset using only a simple cross-entropy loss function by mathematically replacing the complex reward model learning and PPO sampling loop of reinforcement learning-based RLHF.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.Investors' attention was focused on the New York stock market's mixed close, a rebound in technology stocks, and news of a rise in the Nasdaq.
+Next, looking at foreign exchange and macro indicators, the flow of Fed directors who read and deleted and ignored Trump's interest rate cut email was detected, which is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, across the industry and stock market, there is a diagnosis that Kia's European electric vehicles EV4 and EV2 face a 10% tariff threshold for export to the UK, and differentiation by sector continues.
+
+In the field of international security and national defense, news of the U.S. Assistant Secretary of Defense's closed-door visit to Korea and observation of coordination of wartime operational control issues prior to ministerial talks were highlighted as major agenda items.
+In addition, on the stage of global defense industry and diplomatic cooperation, the Korea Electrotechnology Research Institute is holding a defense technology development seminar, and the trend of seeking K-defense industry electrification cooperation is confirmed, and geopolitical risk management is emphasized.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+Today will be the day when the greatest opportunities of my life come.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
