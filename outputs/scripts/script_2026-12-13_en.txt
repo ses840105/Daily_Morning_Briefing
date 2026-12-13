@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing, December 13, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.The news that Musk's AI agent will use tokens 1,000 times more than humans within 2 to 3 years is attracting great attention from the global tech industry.
+In addition, as for the next-generation model and infrastructure trends, comparison of Nvidia, Samsung Electronics, and LG Electronics' physical AI robot strategies, and the three companies' three-color trend from semiconductors to actuators to autonomous factories, the competition for leadership in the ecosystem appears to be intensifying.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on the analysis of Open AI Korea and the appointment of former LG Electronics Vice President Jeong Ki-hyun as the new Korean CEO.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+Key papers released today include VITRO: A Study on Extracting Objects Sealed in Refractive Containers Using Gaussian Ray Tracing, which is highly regarded in terms of inference efficiency and advancement of autonomous agents.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Two Minute Papers focused on how NVIDIA's AI made game physics incredibly fast and pointed out the changes that technological innovation will bring.
+Additionally, the Two Minute Papers channel focused on This Free AI Makes AI Subscriptions Look Ridiculous, providing key takeaways for practitioners and developers to keep an eye on.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools of note are Ollama & llama.cpp - local GGUF quantization model high-performance runtime.It is a tool that uses the pure C/C++-based llama.cpp engine as a backend to package and locally serve open source LLM with one click in macOS Metal and general GPU environments without external cloud communication.
+Also worth noting are the key techniques: TensorRT-LLM & FP8 Quantization - an inference compiler dedicated to NVIDIA GPUs.It is an inference acceleration library that combines the latest FP8 quantization, in-flight batching, and a custom FlashAttention kernel optimized for NVIDIA Tensor Core hardware to provide data center-class maximum computational throughput.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.Thanks to semiconductor exports, investors' attention was focused on news of the won-dollar exchange rate falling despite the strong U.S. dollar.
+Next, looking at foreign exchange and macro indicators, the US Democratic Party is looking at Trump's tariffs, pushing for tariff withdrawal and reduction of Trump's authority > Seattle News/Hot Issues, which is expected to act as a major variable in asset prices and liquidity in the future.
+Also, in the overall industry and stock market, 1,230 won vs.1,460 won, Next year's won and dollar exchange rates Diagnosed with unexpected variables, differentiation by sector continues.
+
+In the field of international security and defense, the news that Trump's phone call had a good atmosphere was highlighted as a major topic, even though he told Zelensky not to interfere with the end of the war.
+In addition, on the global defense industry and diplomatic cooperation stage, foreign partners highly evaluate the self-reliance ability of Vietnam's defense industry.Trends are being identified and geopolitical risk management is being emphasized.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a deep breath and repeat this sentence in your mind.
+I love myself just as I am, and I strongly believe in my infinite potential.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
