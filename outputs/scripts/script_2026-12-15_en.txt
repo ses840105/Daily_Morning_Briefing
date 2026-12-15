@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing, December 15, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.The news that LG CNS has joined Antropic's official reseller and will begin selling Claude for corporate use is drawing great attention from the global tech industry.
+In addition, as a next-generation model and infrastructure trend, the trend of changing the landscape of future industries as a physical AI base in Gyeongbuk Province continues, and the competition for leadership in the ecosystem appears to be intensifying.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on the disclosure of Salesforce, Google and Gemini Force, and analyzes related to sales, collaboration, and data analysis automation.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+Key papers released today include ArcheOne-3D: A study on grounding all 3D objects in the wild, which is highly regarded in terms of inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Two Minute Papers focused on DeepMinds AI doing what I always wanted AI to do and pointed out the changes that technological innovation will bring.
+The Fireship Channel also highlighted OpenAI Just Crashed Anthropics' $1 Trillion Party, providing key takeaways for executives and developers to keep an eye on.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are vLLM & PagedAttention - zero memory fragmentation high-speed serving engines.It is an open source serving engine that eliminates KV cache memory waste when serving LLM and increases throughput by up to 24 times by introducing the PagedAttention algorithm inspired by the OS's virtual memory paging technique.
+Also noteworthy are the key techniques: GraphRAG & Corrective RAG - Knowledge Graph Combined Unsupervised Search Augmentation.To overcome the limitations of simple keywords or dense vector similarity searches, our advanced RAG architecture extracts entity and relationship graphs from unstructured text and combines community summaries to cover the entire context.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.S&P 500 futures rose ahead of PPI, reflecting Oracle's good performance, and investors' attention was focused on the news of the U.S. Treasury interest rate drop.
+Looking at foreign exchange and macro indicators, the President of the St. Louis Fed is expected to further increase interest rates by the spring of next year, which is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, in the industry and stock market as a whole, differentiation by sector continues, with diagnoses related to KOSPI, which fell 1% in the early hours of the day and fell below the 5,100 mark, and KOSDAQ was flat.
+
+In the field of international security and defense, the news of K-Prevent Defense Technology Leaks, DAPA, National Intelligence Service, Counterintelligence Headquarters, and the 2026 Defense Technology Protection Joint Briefing Session were highlighted as major agenda items.
+In addition, on the global defense industry and diplomatic cooperation stage, trends in the defense logistics market opening to the private sector and new growth opportunities for logistics companies are confirmed, and geopolitical risk management is emphasized.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a deep breath and repeat this sentence in your mind.
+No matter what trials come my way, I deal with them flexibly and grow to the next level.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
