@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing, December 18, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.Open AI, which has difficulty raising funds, is attracting great attention in the global tech industry as news spreads that it is seeking to attract individual investors ahead of its IPO next year.
+Along with this, next-generation model and infrastructure trends include OpenN, integrated control from its own AI agent to subscription AI, and the trend of AX foundry advancement continues, and the competition for leadership in the ecosystem appears to be intensifying.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on the integration of domestically produced NPUs into welfare AI inference servers, and empirical analyzes have been raised by the Social Security Information Service and the AQC Center.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+The main paper published today is Noisy Latent Semantics Problem: Pioneering Research on the Reconfiguration-Diffusion Potential of VAE for Multimodal Synthesis, which is highly regarded in terms of inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, AI Explained focused on Astra-6.3, Model 7, and hyperacceleration, pointing out the changes that technological innovation will bring.
+In addition, the Layperson channel, an outsider, focused on AI news - the launch of GPT SkyDive for verbal PC manipulation, the release of Google Gemini Agent for free, the release of DeepSeek V4.1 Flash, ChatGPT chat, and work tab integration, and delivered key implications that executives and developers should pay attention to.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tool to note is Speculative Decoding - a lossless 3x inference acceleration technique.A small draft model speculatively generates multiple tokens at lightning speed, and the main target model verifies them in parallel with just one forward operation, reducing decoding speed by 2 to 3 times without losing accuracy.
+Also worth noting are the key techniques: DPO & SimPO - Direct Preference Sorting without Compensation Model.This is an alignment technique that directly learns the human preference dataset using only a simple cross-entropy loss function by mathematically replacing the complex reward model learning and PPO sampling loop of reinforcement learning-based RLHF.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.KOSPI fluctuated in a flat range, searching for direction, and with news of a 1% rise in the KOSDAQ, investors' attention was focused.
+Next, looking at foreign exchange and macro indicators, the New York Stock Exchange, a warm wind for the second day, Micron with the highest performance, and a downward trend after hours were detected, which is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, across industries and the stock market, after a slight decline in the KOSPI, there is a diagnosis of a strong convergence and fluctuations in the 5,100 level, and differentiation by sector continues.
+
+In the field of international security and defense, Gumi City leaps forward as a key K-defense industry base city!The news became a major topic of discussion.
+In addition, on the global defense industry and diplomatic cooperation stage, geopolitical risk management is being emphasized as Hanwha Asset Management enters the European ETF market for the first time, and K Defense Industries and two manufacturing companies are listed.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+I am the creator of my life, and I will make every day a masterpiece.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
