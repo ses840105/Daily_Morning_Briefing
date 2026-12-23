@@ -1,5 +1,5 @@
 # 📰 GOOGLE NEWS BRIEFING | 데일리 모닝 카드뉴스 인텔리전스
-> **발행 일시**: 2026-12-21 09:00 KST | **에디션**: Google News Style Card Edition | **총 6개 카드뉴스**
+> **발행 일시**: 2026-12-23 09:00 KST | **에디션**: Google News Style Card Edition | **총 6개 카드뉴스**
 
 ================================================================================
 
@@ -14,34 +14,34 @@
 ### 📺 4. 유튜브 추천 테크 영상 (YouTube Tech Picks)
 
 ### 🛠️ 5. 주목할 만한 AI/ML 신규 툴 & 핵심 기법 (New AI Tools & Techniques)
-- **[CARD 01 | Google DeepMind / 학계]** [Speculative Decoding (추측 디코딩) - 무손실 3배 추론 가속 기법](https://arxiv.org/abs/2211.17192) `오늘`
-  - 💡 **핵심 요약**: 소형 드래프트 모델(Draft Model)이 여러 토큰을 초고속으로 추측 생성하고, 주 타깃 모델이 단 한 번의 순방향 연산으로 이를 병렬 검증함으로써 정확도 손실 없이 디코딩 속도를 2~3배 단축합니다.
-  - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
-- **[CARD 02 | Stanford / Princeton]** [DPO & SimPO - 보상 모델 없는 다이렉트 선호도 정렬 기법](https://github.com/eric-mitchell/direct-preference-optimization) `오늘`
-  - 💡 **핵심 요약**: 강화학습 기반 RLHF의 복잡한 보상 모델 학습 및 PPO 샘플링 루프를 수학적으로 치환하여, 단순 교차 엔트로피 손실 함수만으로 인간 선호 데이터셋을 직접 학습하는 정렬 기법입니다.
-  - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
-- **[CARD 03 | Ollama / Georgi Gerganov]** [Ollama & llama.cpp - 로컬 GGUF 양자화 모델 고성능 런타임](https://github.com/ollama/ollama) `오늘`
-  - 💡 **핵심 요약**: 순수 C/C++ 기반의 llama.cpp 엔진을 백엔드로 삼아, macOS의 Metal 및 일반 GPU 환경에서 외부 클라우드 통신 없이 오픈소스 LLM을 원클릭으로 패키징하고 로컬 서빙하는 도구입니다.
-  - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
-- **[CARD 04 | NVIDIA]** [TensorRT-LLM & FP8 Quantization - 엔비디아 GPU 전용 추론 컴파일러](https://github.com/NVIDIA/TensorRT-LLM) `오늘`
-  - 💡 **핵심 요약**: 엔비디아 텐서 코어(Tensor Cores) 하드웨어에 최적화된 최신 FP8 양자화, In-flight Batching, 커스텀 FlashAttention 커널을 결합하여 데이터센터급 최대 연산 처리량을 제공하는 추론 가속 라이브러리입니다.
-  - 🏷️ **키워드**: #엔비디아 #프론티어LLM #AI툴
-- **[CARD 05 | Anthropic / Open Source]** [MCP (Model Context Protocol) - 에이전트 도구 표준 연동 규격](https://github.com/modelcontextprotocol) `오늘`
+- **[CARD 01 | Anthropic / Open Source]** [MCP (Model Context Protocol) - 에이전트 도구 표준 연동 규격](https://github.com/modelcontextprotocol) `오늘`
   - 💡 **핵심 요약**: LLM 애플리케이션과 로컬/원격 데이터 소스 및 도구(Tools)를 안전하고 표준화된 방식으로 연결하는 오픈 프로토콜입니다. 에이전트가 로컬 파일, DB, 웹 API를 일관된 인터페이스로 탐색하고 호출할 수 있도록 지원합니다.
   - 🏷️ **키워드**: #AI아키텍처 #AI툴 #ML기법
-- **[CARD 06 | DeepSeek Research]** [GRPO (Group Relative Policy Optimization) - 추론 강화학습 기법](https://arxiv.org/abs/2402.03300) `오늘`
+- **[CARD 02 | DeepSeek Research]** [GRPO (Group Relative Policy Optimization) - 추론 강화학습 기법](https://arxiv.org/abs/2402.03300) `오늘`
   - 💡 **핵심 요약**: 별도의 거대한 가치(Critic) 신경망 없이, 동일 프롬프트에 대한 여러 출력 그룹의 상대적 보상만으로 모델을 강화학습시키는 혁신적 기법입니다. DeepSeek-R1의 핵심 추론 능력 도약의 기반이 되었습니다.
   - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
+- **[CARD 03 | vLLM Project / UC Berkeley]** [vLLM & PagedAttention - 메모리 단편화 제로 고속 서빙 엔진](https://github.com/vllm-project/vllm) `오늘`
+  - 💡 **핵심 요약**: OS의 가상 메모리 페이징 기법에서 착안한 PagedAttention 알고리즘을 도입하여, LLM 서빙 시 KV 캐시 메모리 낭비를 제로화하고 처리량을 최대 24배 끌어올린 오픈소스 서빙 엔진입니다.
+  - 🏷️ **키워드**: #프론티어LLM #AI툴 #ML기법
+- **[CARD 04 | Microsoft Research / 학계]** [GraphRAG & Corrective RAG - 지식 그래프 결합 자율 검색 증강](https://github.com/microsoft/graphrag) `오늘`
+  - 💡 **핵심 요약**: 단순 키워드나 밀집 벡터 유사도 검색의 한계를 극복하기 위해, 비정형 텍스트에서 엔티티와 관계 그래프를 추출하고 커뮤니티 요약을 결합하여 전체 맥락을 포괄하는 고급 RAG 아키텍처입니다.
+  - 🏷️ **키워드**: #AI툴 #ML기법 #LLM엔지니어링
+- **[CARD 05 | Unsloth AI]** [Unsloth & QLoRA - 2배 빠른 초경량 LLM 파인튜닝 프레임워크](https://github.com/unslothai/unsloth) `오늘`
+  - 💡 **핵심 요약**: 수학적으로 정확하게 수동 유도된 커스텀 역전파(Backpropagation) GPU 커널을 적용하여, 허깅페이스 대비 파인튜닝 속도를 2배 가속하고 메모리 사용량을 최대 80% 줄인 경량화 도구입니다.
+  - 🏷️ **키워드**: #프론티어LLM #AI툴 #ML기법
+- **[CARD 06 | LangChain / OpenAI]** [LangGraph & Swarm - 상태 그래프 기반 멀티 에이전트 제어](https://github.com/langchain-ai/langgraph) `오늘`
+  - 💡 **핵심 요약**: 단방향 DAG 파이프라인의 한계를 넘어, 순환(Cycles), 분기, 휴먼인더루프(Human-in-the-loop), 분산 체크포인팅을 완벽하게 제어할 수 있는 상태 머신 기반 에이전트 프레임워크입니다.
+  - 🏷️ **키워드**: #AI아키텍처 #AI툴 #ML기법
 
 --------------------------------------------------------------------------------
 
 ## 📄 [SECTION 2] 🌐 글로벌 경제 · 군사/안보 · 세계 정세 카드뉴스
 
 ### 📊 글로벌 증시 히트맵 & 주요 지표 (US & KR Stock Heatmaps)
-- **🇺🇸 미국 S&P 500 / NASDAQ**: **S&P 500**: 7,301.33 (+1.46%) | **NASDAQ**: 24,888.18 (+1.92%) | **Dow Jones**: 49,574.63 (+1.23%) | **SOX 반도체**: 10,194.41 (+0.14%)
-  - 📈 시장 등락: 상승 19 / 하락 1 | 🔥 최고: NVIDIA (+11.75%) | 💧 최저: Eli Lilly (-0.46%)
-- **🇰🇷 한국 KOSPI / KOSDAQ**: **KOSPI**: 5,153.66 (+2.26%) | **KOSDAQ**: 743.46 (+1.49%) | **USD/KRW**: 1,344.02 (+0.39%)
-  - 📈 시장 등락: 상승 13 / 하락 7 | 🔥 최고: HD현대중공업 (+6.18%) | 💧 최저: 삼성바이오로직스 (-1.99%)
+- **🇺🇸 미국 S&P 500 / NASDAQ**: **S&P 500**: 7,349.16 (+0.66%) | **NASDAQ**: 25,017.28 (+0.52%) | **Dow Jones**: 49,799.83 (+0.45%) | **SOX 반도체**: 10,125.62 (-0.67%)
+  - 📈 시장 등락: 상승 16 / 하락 4 | 🔥 최고: Tesla (+4.60%) | 💧 최저: Micron (-6.22%)
+- **🇰🇷 한국 KOSPI / KOSDAQ**: **KOSPI**: 5,239.43 (+1.73%) | **KOSDAQ**: 749.68 (+0.37%) | **USD/KRW**: 1,335.08 (-0.55%)
+  - 📈 시장 등락: 상승 13 / 하락 7 | 🔥 최고: 한화에어로스페이스 (+5.15%) | 💧 최저: 삼성SDI (-5.21%)
 
 ### 📈 1. 글로벌 거시 경제 & 금융 지표 (Macro Economy & Markets)
 
@@ -67,6 +67,6 @@
 
 ## 🌅 [SPECIAL] 아침 긍정 명상 & 확언
 
-> **"내 안에는 어떤 어려움도 극복할 수 있는 무한한 지혜와 힘이 있다."**
+> **"나는 나 자신을 있는 그대로 사랑하며, 나의 무한한 잠재력을 굳게 믿는다."**
 
 *이 문장을 마음속으로 3번 되뇌어 보세요. 당신의 하루가 긍정적인 에너지로 가득 찰 것입니다.*
