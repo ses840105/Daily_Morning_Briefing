@@ -1,0 +1,37 @@
+hello.This is the Daily Morning Intelligence Briefing, December 24, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+This is the most noteworthy technology news today.News of KAIST's success in connecting two neural networks using semiconductor artificial neurons is drawing great attention from the global tech industry.
+At the same time, as next-generation models and infrastructure trends, KAIST, connecting neural networks with transistors, and exploring the possibility of electronic neural bridges continue, the competition for leadership in the ecosystem appears to be heating up even more.
+In addition, in the semiconductor and cloud supply chain, the attention of market participants is focused on the emergence of a retired researcher from KIST, a new alloy discovered through POSTECH AI, and the analysis of neural network connections using KAIST artificial neurons.
+
+The following is the archive's latest artificial intelligence research news that is attracting attention in academia.
+The main paper published today is research on the future of artificial intelligence and operational planning in wargaming, which is highly regarded in terms of inference efficiency and autonomous agent advancement.
+
+Next, let’s look at popular tech videos on YouTube.
+First, Two Minute Papers highlights OpenAI just dropped a million-dollar math bomb and points out the changes that technological innovation will bring.
+Additionally, Yannic Kilcher's channel focused on basic location re-indexing for Sparse Attention and delivered key takeaways that practitioners and developers should pay attention to.
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are vLLM & PagedAttention - zero memory fragmentation high-speed serving engines.It is an open source serving engine that eliminates KV cache memory waste when serving LLM and increases throughput by up to 24 times by introducing the PagedAttention algorithm inspired by the OS's virtual memory paging technique.
+Also noteworthy are the key techniques: GraphRAG & Corrective RAG - Knowledge Graph Combined Unsupervised Search Augmentation.To overcome the limitations of simple keywords or dense vector similarity searches, our advanced RAG architecture extracts entity and relationship graphs from unstructured text and combines community summaries to cover the entire context.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+First of all, this is the most noteworthy news in the financial market.Investors' attention was focused on the rebound in U.S. semiconductor stocks, with KOSPI nearing the 5,300 mark and news of a simultaneous rise in Samchunix.
+Looking at foreign exchange and macro indicators, the US-China tariff war has been avoided, and the trade truce is expected to be extended until July next year, which is expected to act as a major variable in asset prices and liquidity in the future.
+In addition, in the industry and stock market as a whole, differentiation by sector continues, with KOSPI showing an upward trend in the early part of the market and diagnosis related to the 5300 line.
+
+In the field of international security and defense, Trump's wish for Russia, Ukraine, and the end of the war based on faithful implementation of the Christmas ceasefire were highlighted as major agenda items.
+In addition, in the global defense industry and diplomatic cooperation, geopolitical risk management is being emphasized as Russia plans to strengthen hybrid warfare against Europe next year and even plans for assassination.
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+Every positive decision I make leads to great success and abundance.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
