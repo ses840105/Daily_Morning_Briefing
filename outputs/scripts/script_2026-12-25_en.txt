@@ -1,0 +1,24 @@
+hello.This is the Daily Morning Intelligence Briefing, December 25, 2026.
+For those of you who are starting your day today, we summarize the key news that occurred overnight in the global market and technology ecosystem in an easy-to-understand manner.
+Today's briefing will be delivered in the following order: artificial intelligence and semiconductor technology trends, the latest research papers from academia and YouTube tech trends, the latest AI tools and techniques to note, and global macroeconomic and security issues.
+
+First, the first section is about artificial intelligence, big tech semiconductors, and academic research trends.
+
+
+
+Next, we will introduce the latest AI/ML tools and techniques that practical developers and researchers should pay attention to.
+The first tools to note are Unsloth & QLoRA - an ultra-lightweight LLM finetuning framework that is 2x faster.It is a lightweight tool that accelerates fine tuning speed by 2x compared to Hugging Face and reduces memory usage by up to 80% by applying a mathematically accurate, manually derived custom backpropagation GPU kernel.
+Also noteworthy are the key techniques: LangGraph & Swarm - state graph-based multi-agent control.A state machine-based agent framework that goes beyond the limitations of one-way DAG pipelines and provides complete control over circulation, branching, human-in-the-loop, and distributed checkpointing.
+
+We continue with the second section, global macroeconomic and financial markets, and security diplomacy trends.
+
+
+The third section is the three key observation points that you must pay attention to today.
+First, please pay attention to the development of next-generation artificial intelligence agent technology and the reorganization of customized semiconductor supply chains such as HBM Four.
+Second, you should closely examine the direction of the U.S. Federal Reserve's monetary policy, the won-dollar exchange rate trend, and the performance guidance of major big tech companies.
+Third, we recommend that you prepare for market volatility by keeping an eye on the expansion of global defense orders and the schedules of trade and diplomatic negotiations between major countries.
+
+Lastly, here are some positive morning affirmations that will energize your day.
+Please take a comfortable breath and repeat this sentence in your mind together.
+No matter what trials come my way, I deal with them flexibly and grow to the next level.
+I hope that today is a meaningful day for you to fully demonstrate your potential.This concludes the daily morning intelligence briefing.Thank you for listening.
